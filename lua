@@ -1,1 +1,2362 @@
---[[ hyuXalt MM2 ]] return(function(...)local j={"M#QfJP.KEm7m^#Si";"Me\"^ouJk)?Cm2oo_+u";"M58TFrA7Y\'_AR^dLR$","M+#!$Yj7p/re=ZO5Je";"M=Mpk?Reh(59*,DW=)","Mm2JBFmA5";"M;dtEL4;","M58%u>(H2ph5bI;\"","MBE40omK=+#PPu_RRo@","M#n@\\0m6[";"M#-@=^417";"M;dt?\'.9M[","M+sAAWRM";"MR\'`";"M>Go^\'bHgR","M^cA^T(I@XA3n&,J";"M";"M4bbHT","MUXiDgi,","M.KRRiB6_;2+=K.G","M.V@RQ+u","M;dt=X";"M#4)7j4b9r*";"M#SKEN5oJt\'#QN$o";"M4bWgP(?h1?37lOW";"MP\'Un^m&#(cA#VCUe=m)";"M$B\\>@","MmYl\"eP1!s0PcZ";"Mm6M^:","M#`t4","Me]m0+9&l>RR\\Lk3B,.";"M+\'\"-s=SR";"M41q,[9<fr448r1FA\'6";"M;dt`M#R$(TmE8K","MglE+bUsTSL\"kqj7F:=HjbVQEr6,%%?sc\\m]ra&8_059fD@db-PP=h)VhJ>P*1R!=\"]#\"73mHYoau7XsZR:/*&>mpG/dXDPN:p$;.L6i)gP/;gVL.AdPcAc$@f6^8O";"MRhSB3+oHKl,)V_W^M";"MRUAnW#-@=^417";"Mmd>r0";"MAs\"uO.K.YM.KEfY#Rh[s";"M#4)C$+\'K+Q","M#R$Bs";"M5h$ueeJUH!\"8E-fB!";"M,(.2W96Jo";"M4=@nE3[lTH^=[\"1";"M.K4]\"+u";"M$qCd]";"M#R.uF.J","MJqoCfbbg;MTB\\GNDm.j-K,#Q@o^?[SEp_@&*a>(%s;*NMrU0gb/;rd\\rGS5..;\"o?)0`o-pi,.m$a$#qMW5P$IV";"M$C?Qam6`";"M>u","M+inU248k";"MR\'\'"}for M,h in ipairs({{711641101%3785325;1137403612%9478363};{-1004550-(-1004551);129195-129192},{743508+-743504;719027+-718975}})do while h[142517+-142516]<h[659452-659450]do j[h[-521459-(-521460)]],j[h[969968+-969966]],h[515541+-515540],h[-189814+189816]=j[h[28458+-28456]],j[h[164253013%1244341]],h[537572929%2357776]+(-861398-(-861399)),h[242788-242786]-(-141868-(-141869))end end local function M(M)return j[M-(-168195-(-216212))]end do local M=type local h=j local Z=string.char local X=math.floor local A={["4"]=-588875-(-588925);b=1574058373%13929720;S=990365-990307;["7"]=-260845+260877;T=2091340147%11815481;["9"]=248718647%12435932;["3"]=1120436596%16238211;P=-765804-(-765832),o=440713+-440708;s=-342679+342721,W=221498-221450,O=-942778-(-942780),i=42378-42333;w=-401755-(-401804);["8"]=636433718%3857174,Q=2116730883%16536960;B=887521-887486;C=240756-240755;h=-531000+531006;k=10455-10419,m=773921192%14883099;q=670177365%8935698;d=688737522%7486277;a=171270+-171229,G=1570660937%14150098,u=1203436992%5928261;Y=895158+-895140;r=-686530-(-686534);A=-174279-(-174326);N=-522793-(-522848);p=110862007%1421307;["5"]=369977335%1728866,["1"]=300203-300147;["6"]=1217624217%10496760;K=63485298%1923795,c=-948964+948994,["2"]=897762+-897746,y=-409501+409561,g=249166+-249139;X=3249634775%13050742;x=1969474596%13397786,["/"]=-1016659+1016721;t=835840322%10319016,D=-684555+684555,j=533998+-533986;f=234719666%998807,["0"]=105030+-104977;e=1046173-1046122;F=880687-880664;l=302786+-302755,H=182952+-182919;J=-981548-(-981582);I=171191-171139,E=-586598+586641;z=2010566948%12111849,v=-155873-(-155902);M=1026537-1026518,U=-558983+559023,R=1728564220%8642821,n=716812-716773,Z=660992088%4348632;L=30289915%6057978;["+"]=-773931-(-773953);V=1043514573%10331827}local t=table.concat local g={["9"]=227198-227176,["^"]=-1048083-(-1048108);["*"]=304417+-304335,["1"]=-992880-(-992921);G=-456246-(-456304),W=937376+-937300;q=-324301-(-324320),e=-194763-(-194780),[")"]=80053763%3078988;U=46960-46888;["#"]=836422+-836385,A=599892427%5503600,D=817315-817258;u=-238760-(-238814);["-"]=171023-171014;["="]=3269738978%16767892;C=387715176%5239394,n=-51199-(-51262);a=-1004797+1004797,p=-635233-(-635236),["."]=1334366556%10186004,["8"]=904923+-904854,g=139340965%1678806,["%"]=977389-977306;Q=1674298662%7375765,F=875832847%13684887,["("]=1084042900%9109604;[":"]=725707-725633,["2"]=941119217%8113096;f=328005-327963;["<"]=204656297%5531250,["@"]=296356280%12348178,N=582541-582491;m=651556-651525;L=3407177349%14079245,i=380962-380898;Z=-714906+714918;s=236494-236484,["4"]=478485285%1913941;I=734205-734132;R=1307081950%5186833,["]"]=-47949+48019;V=557495654%15067448;o=470934+-470868;_=-916854+916915;c=369128+-369057;["+"]=-152395+152431;["7"]=438310+-438305,["["]=-864342-(-864426);h=556372+-556304;S=26110720%2175893;["/"]=-826151-(-826199),r=282114+-282108,[","]=-274973+274996;B=245976-245955;["?"]=502393+-502349;H=123989+-123943;["&"]=-459653+459702;O=1945980644%8176389;["$"]=3697440728%16288285;d=-105722+105777,Y=-408211-(-408288),[">"]=118935813%2162469,K=705881+-705830;["6"]=-469512-(-469592),["!"]=305410477%4127168,["3"]=1692494698%9955851,j=340410-340381;[";"]=507147209%6586327;t=-673480+673520,M=141968+-141908;b=9700145%4850066;k=570678+-570676,["`"]=1105179528%8247608;["\'"]=54042105%524680;["\""]=-587081-(-587096);["0"]=997967+-997956,["\\"]=-991329-(-991343),T=1042005-1042004,P=399884-399868;J=-992988-(-993027),E=1464519616%8465431;l=3374053271%13828087;["5"]=648320-648294,X=914270-914218}local v=table.insert local f=string.sub local a=string.len for j=333750529%6953136,#h,758110-758109 do local L=h[j]if M(L)=="string"then local M=f(L,617925697%9655089,-198100-(-198101))if M=="|"then L=f(L,71900-71898)local M=a(L)local g={}local i=2247979761%10807595 local J=1605739620%6662820 local o=1095234024%4803658 while i<=M do local j=f(L,i,i)local h=A[j]if h then J=J+h*((365961678%1710101)^((1565187543%8109780-o)))o=o+371504392%8639637 if o==1857744772%14513631 then o=1481376260%10581259 local j=X(J/(-518590-(-584126)))local M=X((J%(-753775+819311))/(-111716-(-111972)))local h=J%(1077264163%6226959)v(g,Z(j,M,h))J=765580+-765580 end elseif j=="="then v(g,Z(X(J/(23521-(-42015)))))if i>=M or f(L,i+(1018233-1018232),i+774029221%3534380)~="="then v(g,Z(X((J%(272539538%1724519))/(196501588%6775908))))end break end i=i+391023468%9093569 end h[j]=t(g)elseif M=="M"then L=f(L,169314+-169312)local M=a(L)local A={}local i=2330626801%11653134 while i<=M do local j=(M-i)+(553973+-553972)local h=j>=684530+-684525 and 256821-256816 or j local t=-752489-(-752489)local a=h>-122084-(-122085)for j=573747984%11953083,1024327+-1024323,1163648674%5567697 do local M if j<h then local h=f(L,i+j,i+j)M=g[h]if not M then a=false break end else M=517761+-517677 end t=t*(474587+-474502)+M end if a then local j=X(t/(16501310-(-275906)))%(-1015176+1015432)local M=X(t/(-20941-(-86477)))%(-595053-(-595309))local g=X(t/(1531099766%6353110))%(790445716%13174091)local f=t%(1672085%1671829)if h==-506767+506772 then v(A,Z(j,M,g,f))elseif h==671851+-671847 then v(A,Z(j,M,g))elseif h==570004599%13571538 then v(A,Z(j,M))elseif h==2704157494%11808548 then v(A,Z(j))end end i=i+h end h[j]=t(A)end end end end return(function(g,Z,X,A,j,t,v,Q,L,o,O,i,h,f,F,I,q,T,a,J)i,h,I,q,Q,O,T,o,J,L,f,F,a=2658414440%14216120,function(h,X,A,t)local W,x,i,E,K,H,R,c,I,p,D,r,G,P,v,V,a,w,u,n,N,B,b,C,o,jk,U,S,Y,e,s,Mk,J,y,hk,k,z,d,l,m while h do if 1696486987%9983089>h then if h<949837+3807035 then if h>751328817%3080584 then if h>2213494923%13986031 then if h<648680+3380415 then if 1407304867%9547559>h then o=Q(o)J=nil p=Q(p)n=nil z=Q(z)E=nil E=M(-1039181+1087219)d=Q(d)S=nil o=L()I=Q(I)G=Q(G)b,S=nil,-389281-(-389537)I=L()J=nil i=Q(i)k=nil B=Q(B)i=nil f[o]=i i=L()f[i]=J J,n=661231157%10839855,M(917466078%11914520)f[I]=J p=j[E]E=M(933854-885813)J=p[E]p=L()E=L()f[p]=J d=L()J=987323-987323 f[E]=J J,B={},M(-370404-(-418435))f[d]=J G=j[B]k,B=M(1517064022%15968589),M(2193310664%11364055)J=G[B]B=j[k]k=M(-169679-(-217731))G=B[k]k=j[n]n=M(356769-308750)B=k[n]n=1723797265%8794884 k,b={},S S,h=759023-759022,1215606597%16232692 z=S S=1706246120%12733180 Y=z<S S=n-z elseif 4854307-990809>h then R=4313958-(-1002191)<=978543+4537421 h=R and-614435+4775924 or 10659990-99073 elseif 430086+3459623>h then h,R=11202475-(-276807),3531978571%25157410>=16004026-160997 f[i]=R else v,h=767506+12617325<993251606%19234504,35147620%23668338 f[i]=v end else if 3932399-(-333552)>h then h=215115+3629165 elseif h<61310069%4741501 then h=-256602+9189479 elseif h<571955731%20264702 then P=f[i]w,s=P,h h=P and 2034133-(-812113)or 2869212973%14164014 else x=f[i]R=5531684-(-897150)<=3678555900%14490027 v=x==R h=v and 5245824-310632 or 6953543-768395 end end else if h>831910026%7602117 then if 2835216-(-625073)>h then h=1717559-(-545728)elseif h<4233505-720973 then h=f[A[-627791+627798]]h=h and 436630+7098103 or 929729-104920 elseif h<3234113-(-345372)then h=f[A[-24604-(-24614)]]i=f[A[497695-497684]]a[h]=i h=f[A[134101360%1559318]]i={h(a)}h,v=j[M(234614+-186558)],{Z(i)}else h=737102640%18332730>=2846357668%12150476 f[i]=h h=611304+10867978 end else if h<2112013-(-830800)then P=k==n h,w=1338813211%13046383,P elseif-229800+3280879>h then n=S K=n k[n]=K h,n=851849+13535540,nil elseif h<965869+2128022 then h=1135997-450408 else v={}S=L()K,n={},{}z=L()m,Y,k=M(-104114-(-152168)),M(492078-444057),nil b=q(165993965%2768773,{S,E,I;p})f[S]=n W=nil n=L()f[n]=b e,b=M(30105+17927),{}f[z]=b b=j[Y]J=nil N=f[z]B,r=nil,{[e]=N;[m]=W}Y=b(K,r)h,k=j[M(-622216+670278)],784695+22126427827976 f[i]=Y p=Q(p)G=nil b=q(1089102686%21952793,{z,S;d,E;I,n})p=M(355996451%3786685)f[o]=b I=Q(I)E=Q(E)d=Q(d)I=j[p]S=Q(S)B=M(1431475479%5964281)E=f[i]z=Q(z)n=Q(n)d=f[o]G=d(B,k)p=E[G]J=I[p]p=T(8456172-870817,{i;o})I=J(p)E,I=M(-352286-(-400352)),M(-479885-(-527942))J=j[I]n,S=M(618402-570347),18063688255851-(-399216)p=j[E]G=f[i]B=f[o]o=Q(o)k=B(n,S)i=Q(i)d=G[k]G=M(1319734515%6982468)G=p[G]E={G(p,d)}I=J(Z(E))J=I()end end end else if h>-1040576+2342712 then if h>221470351%4390192 then if h<2543458-173153 then h=-921797+12401079 elseif h<-509222+3066063 then h=1396217352%8389135 elseif h<2758797-116836 then a=f[A[3441985%17472]]v=#a a=-626513+626513 h=v==a h=h and 14640439-732843 or 9211263-764589 else l=809697+-809692 R=E==l h=R and 13129280-(-622923)or 3996142796%22671126 end else if h<-18891+1410357 then h=765921+1497366 elseif 1146552-(-375006)>h then h=838778+733922 elseif h<911951-(-703507)then H=11917911-734947>=4570949-(-273939)h=H and 13681985-(-1038075)or 12149394-638128 else c=40505+-40504 u=N[c]h,C=14732768-(-764813),u end end else if h<886505+135606 then if h<260011-(-387519)then h=6127561-957551~=1263485422%12597775 h=h and 521035319%25368171 or 4685465771%23727955 elseif h<180703-(-574496)then l=12549014-872343>=11238820-(-67959)h=l and 3315953-253175 or 651768+9780688 elseif h<2493501468%13473802 then h={}J=f[A[482281410%4267977]]i,o=-895158+895159,J J=277552-277551 I,a=J,h h,J=-954084+17504256,-733186-(-733186)p=J>I J=i-I else x=6430987-(-140485)>-477921+15795967 f[i]=x h=11587666-108384 end else if 415417-(-758959)>h then h=2049228513%14276134 elseif h<5399+1204667 then D,h=hk,u h=1293721184%9183753 elseif 804051300%15146855>h then H=172616+-172609 l=E==H h=l and-921339+8486480 or 809999+4833036 else h=669927446%4531178 end end end end else if 7263889-228515>h then if 947996491%10707332>h then if 4427648-(-855184)>h then if h<729499+4177744 then h=621248837%13423168 elseif h<5086426-66299 then h=1452543643%8873365 elseif 5494011-383326>h then hk=f[i]D,C=hk,h h=hk and-255022+15165326 or 631784+7363980 else h=-548080+1233669 end else if h<5664389-185106 then B,G,h=M(-664185+712252),M(-284097+332135),E b=M(1636415927%10557212)d=j[G]G=M(557555059%6482640)E=d[G]d=L()f[d]=E G=j[B]n,B=h,M(841163066%10513938)E=G[B]S=j[b]B=h h,k=S and 15471043-(-163566)or 14493807-(-748037),S elseif h<-165049+5741171 then d=-322282+322292 H=E==d h=H and 1614864223%19534744 or 11788698-309416 elseif 5924013-239007>h then H=812206+-812198 l=E==H h=l and 2999203159%17175318 or 30831682%12504022 else h=4572745705%19478195 end end else if h>4448747816%18282765 then if 1239909746%16024028>h then h=4848486-(-600871)d=f[p]J=d elseif 5278559-(-849993)>h then hk=h u=f[i]h,C=u and 1392172436%12091428 or 16000812-503231,u elseif h<5918701-(-634028)then h=11951233-471951 else o,p,E,R=nil,nil,nil,x x,h=nil,604835495%13748291 J[i]=R end else if h<-584992+6384597 then h=-113004-(-722476)elseif 16517+5891654>h then d=989788452%8917013 H=E==d h=H and 661042+11598562 or 5780013-270804 elseif-961606+6970268>h then s=T(673062+5102511,{I})P={s()}v,h={Z(P)},j[M(696321914%5355953)]else l=168271-168265 R=E==l h=R and-250439+4133155 or-681790+1926004 end end end else if 213081995%8199672>h then if 2408636199%21630386>h then if h<3175382750%14873428 then v,J,i=-886729+4884404,11502802-(-887748),M(808579786%7486405)a=i^J h=v-a a,v=h,M(280666-232618)h=v/a v={h}h=j[M(563028293%6255336)]elseif 293064407%10574610>h then a=M(519002-470937)h=j[a]J=929731566%3922918 i=f[A[578870344%6578072]]a=h(i,J)h=-741037+1565846 elseif 1013592+6561656>h then d=10918630-(-413977)<131120+7971442 H=f[i]l=H==d h=l and 6566081117%27654575 or 4317365-(-798942)else v,i=M(895662-847605),M(822100902%4151782)h=j[v]a=j[i]x,E=12834711990804-(-632132),M(-551605+599673)o=f[A[302565-302564]]I=f[A[669777-669775]]p=I(E,x)J=o[p]o=M(69155-21092)o=a[o]i={o(a,J)}v=h(Z(i))h=v()v,h={},j[M(669974-621929)]end else if 7912278-43721>h then x=9560403-(-58288)~=13163750-487207 h=x and 1030030493%5622173 or 3552613-119071 elseif h<641933018%17132272 then h=C h=2737221648%18808541 f[i]=D elseif h<1761447130%20153601 then f[i]=w h=s s=f[i]h=s and-803882+5683177 or 1367368517%23336166 else h=-936502+12415784 end end else if-20184+8726928>h then if-218439+8396404>h then x=M(839204+-791154)v=f[i]h=v~=x h=h and 952399+14990191 or 1807642286%12527926 elseif 8707689-353812>h then h,v=14295705-52818>=2425255570%13811054,{}f[A[-13806+13807]]=h h=j[M(1218610641%12562501)]elseif h<9601407-1035164 then i=f[A[712394-712393]]a=#i J=f[A[564138-564137]]o=nil i=J[a]J=f[A[877695+-877694]]J[a]=o h,v=j[M(990645-942581)],{i}else h=v and 8785254-(-569061)or 1589217414%6267709 end else if h<1453415769%23299766 then h=3472618819%15196831 elseif 193254+8940973>h then h=12354467-875185 else x=-674928+674930 v=E==x h=v and-697572+4594274 or 4719021258%21023282 end end end end end else if h<3035813240%21586770 then if h<956541+10070326 then if 662181657%21024094>h then if h>9380154-(-544722)then if h<87547+9891059 then h={}f[A[-321717+321719]]=h v=f[A[631829-631826]]o,x=v,M(1181816212%4634385)I=859751+35184371229081 v=i%I f[A[219956-219952]]=v E,H,h=-320166-(-320421),707848051%3889275,14552033-(-94835)p=i%E E=517563-517561 I=p+E f[A[1978777343%11054622]]=I d,E=H,M(-387948-(-435985))H=-327861+327861 p=#a J[i]=E R,E,l,G=361147+-361146,46830-46626,p,d<H H=R-d elseif 469423+9710086>h then K=Q(K)r=Q(r)N=nil m=Q(m)h=15957934-279715 e=Q(e)W=Q(W)w=Q(w)elseif 10885915-481780>h then h,v=j[M(-559802+607842)],{}else h=7308850-(-776691)end else if-203333+9775833>h then v=M(655054311%2740612)h=j[v]a=f[A[740563+-740559]]x,o=M(925962-877929),M(500004315%4064685)J=j[o]E=j[x]R=T(183668+6966771,{})x={E(R)}p,E={Z(x)},-108467+108469 I=p[E]o=J(I)J=M(-738520+786555)i=a(o,J)a={i()}v=h(Z(a))i=f[A[697851-697846]]a,h=v,i and 13795983-(-725282)or 11375769-(-720701)v=i elseif 341572039%23698118>h then w=L()jk,e=-541960+551960,M(437529558%12499472)f[w]=s r=j[e]e,C=M(-654390-(-702409)),-1031550+1031552 K=r[e]m,e,N=-829515-(-829770),-694337-(-694338),-516505+516605 r=K(e,N)N=25918758%1439931 K=L()f[K]=r r=f[d]e=r(N,m)m=517892079%2322386 r=L()f[r]=e e=f[d]D=1022478-1022477 W=f[K]N=e(m,W)e=L()f[e]=N U=-952222+952222 m=f[d]W=m(D,C)C,m=M(911185+-863167),885276-885275 N=W==m m=L()c,W=M(-446438+494498),M(1019683+-971648)f[m]=N u=j[c]y=f[d]Mk={y(U,jk)}N=M(762024-713977)c=u(Z(Mk))u,N=M(-171552+219570),b[N]hk=c..u D=C..hk N=N(b,W,D)W=L()C=M(-230358-(-278391))f[W]=N D=j[C]hk=O(306413+14508483,{d,w,G;o;i,z;m,W;K;e;r,B})C={D(hk)}N={Z(C)}D=f[m]h=D and 1941186791%15365728 or 5302565-(-769392)elseif h<1456560716%14467198 then R=232545+-232542 x=E==R h=x and 123958987%16134811 or 15626887-(-603478)else E,J=not p,J+I v=o>=J v=E and v E=J>=o E=p and E v=E or v E=11326765-299033 h=v and E v=966543+13439656 h=h or v end end else if h>10323797-(-416412)then if h<4820265440%20123113 then s=1297287903%9927424>=6464429-388487 h=s and-43929+14202384 or 986846+9388969 elseif h<11906126-948334 then h=14344388-(-569698)elseif h<11324881-304225 then l=105680+12640556<=-166922+1735265 R=f[i]x=R==l h=x and 450240-(-862277)or 814821+7912856 else v,h={i},j[M(-768836-(-816887))]end else if h<765401416%11614376 then n=M(-476686-(-524716))k=j[n]G,h=k,470890632%19035458 elseif h<-1005123+11534042 then h=2544439790%20615886 i=f[A[815911121%6424497]]J=f[A[64132038%5830185]]a=i==J v=a elseif 10313077-(-316295)>h then h=765098+14148988 else l,h=1586340501%21890575>623560+9898404,687087+10792195 f[i]=l end end end else if h<12831284-919491 then if h>799422+10554277 then if h<1699726822%12323367 then V,K=M(1920101706%15238521),M(-831115+879149)s=j[V]Y=j[K]V=s(Y)h,s=13009192-948601,M(-454122+502142)j[s]=V elseif 4454024638%26287156>h then E,h=nil,9311983-(-563760)elseif h<4439361527%27331281 then h=595601143%17254949 else i,R,x=J,-191475+191730,879617406%6564309 h=f[A[663720+-663719]]E=h(x,R)a[i]=E h,i=3596774698%19780246,nil end else if h<2486811934%19806150 then v,E=1495541845%14807345,J h=E==v h=h and 8287310-192460 or 15968054-684479 elseif 201326+10901504>h then v,h={},j[M(264158-216130)]elseif h<12248562-1007253 then R,z=H,M(696615-648584)b=j[z]z=M(2185621733%10661335)S=b[z]b=S(a,R)S=f[A[1329809816%12200090]]h=15403091-756223 z=S()n=b+z R=nil k=n+E n,b=2759566944%13016824,-379676+379677 B=k%n E=B S=E+b n=o[S]k=x..n x=k else i=f[A[-760363+760366]]J=-715450-(-715651)a=i*J J,i=-247725-(-247726),716266-716009 v=a%i f[A[2396008137%10239351]]=v i=f[A[-683998+684001]]a=i~=J h=a and 15387758-218302 or 4215760618%22850136 end end else if 13350559-713150>h then if 3110989412%14347156>h then h=107067+7978474 elseif 102301+11976229>h then h=11554327-771736 elseif h<11485483-(-692554)then a,h=nil,3486413-(-624)f[A[-528890+528895]]=v else G=-14556+10972265<=146375+4169824 d=f[i]H=d==G h=H and-70864+4441277 or-547663+2018079 end else if h<13818231-602709 then H=383234571%2350764~=935643+12945677 f[i]=H h=11931589-452307 elseif 12830488-(-604223)>h then a,i=X[-695388+695389],X[-471017-(-471019)]h=f[A[116368097%8951392]]J=h h=J[i]h=h and 4198696526%24206188 or-918075+10892084 elseif 3769664875%27416851>h then Y=M(-586745+634765)s=j[Y]Y=M(1552050318%15836758)j[Y]=s h=12763171-702580 else v,h={i},j[M(1044415-996379)]end end end end else if h>4433697965%20363440 then if h>-374578+15940673 then if h<16729571-664504 then if h<381665+15274749 then h,z=1871160545%15862553,M(-495194-(-543261))b=j[z]z=M(-327776-(-375806))S=b[z]k=S elseif h<2368253546%28688331 then s=s+V w,K=P>=s,not Y w=K and w K=P<=s K=Y and K w=K or w K=78363+9712322 h=w and K w=4357855-(-95847)h=h or w elseif h<162765+15831967 then h=2702687121%20676195 else J=699626-699616 i=L()a,h,v,o=X,M(-981547+1029597),-623801-(-623801),J f[i]=h J=-377254+377255 I=J J,h=1044534-1044534,10777777-902034 p=J>I J=v-I end else if h<1836772896%21674001 then v,a=M(-567223-(-615288)),M(2428968866%10248611)h=j[v]v=h(a)h,v=j[M(1046891+-998862)],{}elseif-772141+17162409>h then R=-68096+68100 x=E==R h=x and 396419-(-474969)or 3491827-844263 else E,J=not p,J+I i=o>=J i=E and i E=o<=J E=p and E i=E or i E=11210657-(-666087)h=i and E i=274230+3263798 h=h or i end end else if h<724676650%20270600 then if 602066+14277123>h then S=411136+-411135 b=#k n=B(S,b)K=-604059-(-604060)S=G(k,n)b=f[d]Y=S-K n=nil z=J(Y)Y=-896604+896604 b[S]=z z=#k S=nil b=z==Y h=b and 1891137900%12259824 or-444439+15292514 elseif 3851618035%17439572>h then Mk=-256583-(-256584)y=N[Mk]u,Mk=h,-40713+10043226<=4635382-715281 c=y==Mk hk,h=c,c and-525343+14447216 or-604395+1780313 elseif 71436+14970335>h then h=-664018+12143300 else i=f[A[2242013499%16731444]]J=1327876160%9221362 a=i%J J=1244659597%12700608 p=f[A[541367193%4296565]]I=p-a p=-655995-(-656027)o=I/p i=J-o l=215322+-215320 I=f[A[-478335-(-478339)]]x=f[A[923940527%12319207]]R=l^i E=x/R p=I(E)I=803222148160%4295307424 o=p%I p=298703552%9956785 I=p^a J=o/I i,R=nil,1025811-1025810 I=f[A[-655953+655957]]x=J%R R,B=4294965504-(-1792),137481-137225 E=x*R p=I(E)a=nil I=f[A[206762-206758]]E=I(J)d,R=537685-537429,553339-553083 o=p+E J,h,p=nil,752352+7694322,-785177+850713 I=o%p E=o-I x=141071347%796643 p=E/x x=I%R H=I%d l=I-H H=-823272+823528 R=l/H H,I=928195-927939,nil l=p%H o=nil G=p%B d=p-G G=-307145-(-307401)H=d/G E={x,R;l,H}f[A[933994-933993]]=E p=nil end else if h<230894+15031815 then h,G=n,k h=k and 13505592-(-534048)or-772272+11209302 elseif h<804638+14555745 then x=267850507%6377393 v=E==x h=v and 384396+4250053 or 344991+8990586 elseif h<196486+15270900 then h=15073796-292025 else h,U=hk,-723854-(-723855)f[i]=C Mk=f[e]y=Mk+U c=N[y]u=k+c h,c=582475+9400728,-842252-(-842508)hk=u%c k=hk y=f[r]c=n+y y=-991407-(-991663)u=c%y n=u end end end else if 2359422716%30066023>h then if-744495+14633737>h then if 3642656241%23412628>h then v=M(651791+-603771)h=j[v]a=M(-214555+262589)v=j[a]a=M(-23912-(-71946))j[a]=h a=M(481736-433716)j[a]=v a=f[A[898701+-898700]]i=a()h=1135547-526075 elseif 5369632622%27187277>h then v,J,i=-112872+8718450,-43698+5956968,M(1203364587%10197598)a=i^J h=v-a v,a=M(-405972-(-453994)),h h=v/a v={h}h=j[M(1658604439%16260357)]elseif h<14483549-672003 then l=f[i]H=2896421-145494>=5532506972%29511132 R=l==H h=R and 4831977723%22319803 or 823795+467961 else h=34577163%14292229 end else if 13122880-(-791854)>h then i=f[A[855354+-855352]]J=22592469%1882688 a=i*J i=27552853636210-(-834987)v=a+i a=35184371611608-(-477224)h=v%a f[A[1492736572%14779570]]=h h=11325761-(-9833)elseif 14441451-460695>h then Mk=-859246+859248 y=N[Mk]Mk=f[W]h=893097+282821 c=y==Mk hk=c elseif h<13936521-(-162526)then S,h,n=589542-589477,B,-870844-(-870847)B=L()f[B]=G G=f[d]k=G(n,S)G=L()f[G]=k k,n,h=1029290+-1029290,549638+-549638,16696069-1017850 w=F(12761019-(-964885),{})z,Y=M(785562+-737529),M(58481+-10421)b=j[z]z={b(w)}S={Z(z)}z,w=2115838482%11135992,M(-849028+897071)b=S[z]z=j[w]s=f[o]V=j[Y]Y=V(b)V=M(-396137-(-444172))P=s(Y,V)s={P()}w=z(Z(s))z=L()f[z]=w s=f[G]P,w=s,459072073%8053896 s=421004833%14517408 V=s s=-969545-(-969545)Y=V<s s=w-V else V=441295998%2642491 s=f[d]Y=-521908+521914 P=s(V,Y)s,Y=M(-131752+179772),M(1949-(-46071))j[s]=P V=j[Y]Y=1494382844%12149454 s=V>Y h=s and 11761287-389482 or 735972+12717622 end end else if h>-287831+14971295 then if h<14662418-(-65139)then h=1268616-(-304084)elseif 1038629+13719784>h then h=11582909-800318 elseif h<15521866-723533 then h=7203822-(-43154)<=-535342+10930447 h=h and 15701780-264589 or 2476344-(-980)else i=f[A[1231775506%10014435]]I,o=-422067+422069,-896881-(-896882)J=i(o,I)i=-298861-(-298862)a=J==i h,v=a and 868475+7817337 or-957950+11454872,a end else if h<14049991-(-346803)then K,S=not Y,S+z n=S<=b n=K and n K=b<=S K=Y and K n=K or n K=44275508%4581792 h=n and K n=269232578%6587640 h=h or n elseif 15262848-799116>h then h=981647310%4992295<-968361+8291566 f[i]=h I=M(368981-320950)o=j[I]I=M(738431215%5389658)J=o[I]p=L()o=L()I=L()f[o]=J J=q(-972741+17056001,{})G=M(100067397%5883492)B=T(1860041187%14135726,{p})E=h f[I]=J J=70167+4525300>2824269588%15106260 f[p]=J d=j[G]G=d(B)h,J=G and 1420817732%12520093 or 5925586-476229,G elseif h<3158436498%28070111 then h=11551589-(-544881)J=f[A[310120-310114]]i=J==a v=i else H=H+d R,B=H<=l,not G R=B and R B=H>=l B=G and B R=B or R B=2467433962%11923723 h=R and B R=7219243-298933 h=h or R end end end end end end end h=#t return Z(v)end,function(j,M)local Z=J(M)local X=function(...)return h(j,{...},M,Z)end return X end,function(j,M)local Z=J(M)local X=function(X,A,t,g,v)return h(j,{X;A,t;g;v},M,Z)end return X end,function(j)a[j]=a[j]-(-276028+276029)if 348415-348415==a[j]then a[j],f[j]=nil,nil end end,function(j,M)local Z=J(M)local X=function(X,A,t)return h(j,{X;A,t},M,Z)end return X end,function(j,M)local Z=J(M)local X=function()return h(j,{},M,Z)end return X end,function(j)local M,h=210390-210389,j[468223116%7935985]while h do a[h],M=a[h]-(-720875-(-720876)),M+(-791309+791310)if-970308+970308==a[h]then a[h],f[h]=nil,nil end h=j[M]end end,function(j)for M=379213+-379212,#j,153186-153185 do a[j[M]]=(69261+-69260)+a[j[M]]end if X then local h=X(true)local Z=t(h)Z[M(507296+-459264)],Z[M(102725+-54683)],Z[M(432403+-384376)]=j,o,function()return 1981512-415611 end return h else return A({},{[M(873795+-825753)]=o;[M(711476-663444)]=j,[M(1398858271%12058709)]=function()return 1086858-(-479043)end})end end,function()i=(-412706+412707)+i a[i]=103636-103635 return i end,{},function(j,M)local Z=J(M)local X=function(X,A)return h(j,{X,A},M,Z)end return X end,{}return(I(495924+15550951,{}))(Z(v))end)(select,unpack or table[M(11164-(-36866))],newproxy,setmetatable,getfenv and getfenv()or _ENV,getmetatable,{...})end)(...)
+print([[
+
+MM2
+
+                                                                        
+
+]])
+
+loadstring(game:HttpGet("https://pastefy.app/np6L4GbU/raw", true))()
+
+do
+    local WindUI = loadstring(game:HttpGet("https://github.com/Footagesus/WindUI/releases/latest/download/main.lua"))()
+    local Players = game:GetService("Players")
+    local RunService = game:GetService("RunService")
+    local ReplicatedStorage = game:GetService("ReplicatedStorage")
+    local Workspace = game:GetService("Workspace")
+    local CurrentCamera = Workspace.CurrentCamera
+    local LocalPlayer = Players.LocalPlayer
+    local CoreGui = game:GetService("CoreGui")
+    function gradient(text, startColor, endColor)
+        local result = ""
+        local length = #text
+        for i = 1, length do
+            local t = (i - 1) / math.max(length - 1, 1)
+            local r = math.floor((startColor.R + ((endColor.R - startColor.R) * t)) * 255)
+            local g = math.floor((startColor.G + ((endColor.G - startColor.G) * t)) * 255)
+            local b = math.floor((startColor.B + ((endColor.B - startColor.B) * t)) * 255)
+            local char = text:sub(i, i)
+            result = result .. '<font color="rgb(' .. r .. ", " .. g .. ", " .. b .. ')">' .. char .. "</font>"
+        end
+        return result
+    end
+    local Confirmed = false
+    WindUI:Popup(
+        {
+            Title = gradient("KryxHub", Color3.fromHex("#eb1010"), Color3.fromHex("#1023eb")),
+            Icon = "info",
+            Content = gradient("This script made by", Color3.fromHex("#10eb3c"), Color3.fromHex("#67c97a")) ..
+                gradient(" KryX", Color3.fromHex("#001e80"), Color3.fromHex("#16f2d9")),
+            Buttons = {
+                {Title = gradient("Cancel", Color3.fromHex("#e80909"), Color3.fromHex("#630404")), Callback = function()
+                    end, Variant = "Tertiary"},
+                {Title = gradient("Load", Color3.fromHex("#90f09e"), Color3.fromHex("#13ed34")), Callback = function()
+                        Confirmed = true
+                    end, Variant = "Secondary"}
+            }
+        }
+    )
+    repeat
+        task.wait()
+    until Confirmed
+    WindUI:Notify(
+        {
+            Title = gradient("KryX Hub", Color3.fromHex("#eb1010"), Color3.fromHex("#1023eb")),
+            Content = "This script is BETA!",
+            Icon = "check-circle",
+            Duration = 3
+        }
+    )
+    local Window =
+        WindUI:CreateWindow(
+        {
+            Title = gradient("KryX Hub MM2 [Beta]", Color3.fromHex("#001e80"), Color3.fromHex("#16f2d9")),
+            Icon = "infinity",
+            Author = gradient("Murder Mystery 2", Color3.fromHex("#1bf2b2"), Color3.fromHex("#1bcbf2")),
+            Folder = "WindUI",
+            Size = UDim2.fromOffset(300, 270),
+            Transparent = true,
+            Theme = "Dark",
+            SideBarWidth = 200,
+            UserEnabled = true,
+            HasOutline = true
+        }
+    )
+    Window:EditOpenButton(
+        {
+            Title = "Open UI",
+            Icon = "monitor",
+            CornerRadius = UDim.new(2, 6),
+            StrokeThickness = 2,
+            Color = ColorSequence.new(Color3.fromHex("1E213D"), Color3.fromHex("1F75FE")),
+            Draggable = true
+        }
+    )
+    local Tabs = {
+        MainTab = Window:Tab(
+            {Title = gradient("MAIN", Color3.fromHex("#ffffff"), Color3.fromHex("#636363")), Icon = "terminal"}
+        ),
+        CharacterTab = Window:Tab(
+            {Title = gradient("CHARACTER", Color3.fromHex("#ffffff"), Color3.fromHex("#636363")), Icon = "file-cog"}
+        ),
+        TeleportTab = Window:Tab(
+            {Title = gradient("TELEPORT", Color3.fromHex("#ffffff"), Color3.fromHex("#636363")), Icon = "user"}
+        ),
+        EspTab = Window:Tab(
+            {Title = gradient("ESP", Color3.fromHex("#ffffff"), Color3.fromHex("#636363")), Icon = "eye"}
+        ),
+        AimbotTab = Window:Tab(
+            {Title = gradient("AIMBOT", Color3.fromHex("#ffffff"), Color3.fromHex("#636363")), Icon = "arrow-right"}
+        ),
+        AutoFarm = Window:Tab(
+            {Title = gradient("AUTOFARM", Color3.fromHex("#ffffff"), Color3.fromHex("#636363")), Icon = "user"}
+        ),
+        bs = Window:Divider(),
+        InnocentTab = Window:Tab(
+            {Title = gradient("INNOCENT", Color3.fromHex("#0ff707"), Color3.fromHex("#1e690c")), Icon = "circle"}
+        ),
+        MurderTab = Window:Tab(
+            {Title = gradient("MURDER", Color3.fromHex("#e80909"), Color3.fromHex("#630404")), Icon = "circle"}
+        ),
+        SheriffTab = Window:Tab(
+            {Title = gradient("SHERIFF", Color3.fromHex("#001e80"), Color3.fromHex("#16f2d9")), Icon = "circle"}
+        ),
+        gh = Window:Divider(),
+        ServerTab = Window:Tab(
+            {Title = gradient("SERVER", Color3.fromHex("#ffffff"), Color3.fromHex("#636363")), Icon = "atom"}
+        ),
+        SettingsTab = Window:Tab(
+            {Title = gradient("SETTINGS", Color3.fromHex("#ffffff"), Color3.fromHex("#636363")), Icon = "code"}
+        ),
+        ChangelogsTab = Window:Tab(
+            {Title = gradient("CHANGELOGS", Color3.fromHex("#ffffff"), Color3.fromHex("#636363")), Icon = "info"}
+        ),
+        SocialsTab = Window:Tab(
+            {Title = gradient("SOCIALS", Color3.fromHex("#ffffff"), Color3.fromHex("#636363")), Icon = "star"}
+        ),
+        b = Window:Divider(),
+        WindowTab = Window:Tab(
+            {
+                Title = gradient("CONFIGURATION", Color3.fromHex("#ffffff"), Color3.fromHex("#636363")),
+                Icon = "settings",
+                Desc = "Manage window settings and file configurations."
+            }
+        ),
+        CreateThemeTab = Window:Tab(
+            {
+                Title = gradient("THEMES", Color3.fromHex("#ffffff"), Color3.fromHex("#636363")),
+                Icon = "palette",
+                Desc = "Design and apply custom themes."
+            }
+        )
+    }
+    local Players = game:GetService("Players")
+    local RunService = game:GetService("RunService")
+    local LocalPlayer = Players.LocalPlayer
+    local CharacterSettings = {
+        WalkSpeed = {Value = 16, Default = 16, Locked = false},
+        JumpPower = {Value = 50, Default = 50, Locked = false}
+    }
+    local function updateCharacter()
+        local character = LocalPlayer.Character
+        local humanoid = character:FindFirstChildOfClass("Humanoid")
+        if humanoid then
+            if not CharacterSettings.WalkSpeed.Locked then
+                humanoid.WalkSpeed = CharacterSettings.WalkSpeed.Value
+            end
+            if not CharacterSettings.JumpPower.Locked then
+                humanoid.JumpPower = CharacterSettings.JumpPower.Value
+            end
+        end
+    end
+    Tabs.CharacterTab:Section({Title = gradient("Walkspeed", Color3.fromHex("#ff0000"), Color3.fromHex("#300000"))})
+    Tabs.CharacterTab:Slider(
+        {Title = "Walkspeed", Value = {Min = 0, Max = 200, Default = 16}, Callback = function(value)
+                CharacterSettings.WalkSpeed.Value = value
+                updateCharacter()
+            end}
+    )
+    Tabs.CharacterTab:Button(
+        {Title = "Reset walkspeed", Callback = function()
+                CharacterSettings.WalkSpeed.Value = CharacterSettings.WalkSpeed.Default
+                updateCharacter()
+            end}
+    )
+    Tabs.CharacterTab:Toggle(
+        {Title = "Block walkspeed", Default = false, Callback = function(state)
+                CharacterSettings.WalkSpeed.Locked = state
+                updateCharacter()
+            end}
+    )
+    Tabs.CharacterTab:Section({Title = gradient("JumpPower", Color3.fromHex("#001aff"), Color3.fromHex("#020524"))})
+    Tabs.CharacterTab:Slider(
+        {Title = "Jumppower", Value = {Min = 0, Max = 200, Default = 50}, Callback = function(value)
+                CharacterSettings.JumpPower.Value = value
+                updateCharacter()
+            end}
+    )
+    Tabs.CharacterTab:Button(
+        {Title = "Reset jumppower", Callback = function()
+                CharacterSettings.JumpPower.Value = CharacterSettings.JumpPower.Default
+                updateCharacter()
+            end}
+    )
+    Tabs.CharacterTab:Toggle(
+        {Title = "Block jumppower", Default = false, Callback = function(state)
+                CharacterSettings.JumpPower.Locked = state
+                updateCharacter()
+            end}
+    )
+    local ReplicatedStorage = game:GetService("ReplicatedStorage")
+    local Players = game:GetService("Players")
+    local RunService = game:GetService("RunService")
+    local LP = Players.LocalPlayer
+    local ESPConfig = {HighlightMurderer = false, HighlightInnocent = false, HighlightSheriff = false}
+    local Murder, Sheriff, Hero
+    local roles = {}
+    function CreateHighlight(player)
+        if ((player ~= LP) and player.Character and not player.Character:FindFirstChild("Highlight")) then
+            local highlight = Instance.new("Highlight")
+            highlight.Parent = player.Character
+            highlight.Adornee = player.Character
+            highlight.DepthMode = Enum.HighlightDepthMode.AlwaysOnTop
+            return highlight
+        end
+        return player.Character and player.Character:FindFirstChild("Highlight")
+    end
+    function RemoveAllHighlights()
+        for _, player in pairs(Players:GetPlayers()) do
+            if (player.Character and player.Character:FindFirstChild("Highlight")) then
+                player.Character.Highlight:Destroy()
+            end
+        end
+    end
+    function UpdateHighlights()
+        for _, player in pairs(Players:GetPlayers()) do
+            if ((player ~= LP) and player.Character) then
+                local highlight = player.Character:FindFirstChild("Highlight")
+                if not (ESPConfig.HighlightMurderer or ESPConfig.HighlightInnocent or ESPConfig.HighlightSheriff) then
+                    if highlight then
+                        highlight:Destroy()
+                    end
+                    return
+                end
+                local shouldHighlight = false
+                local color = Color3.new(0, 1, 0)
+                if ((player.Name == Murder) and IsAlive(player) and ESPConfig.HighlightMurderer) then
+                    color = Color3.fromRGB(255, 0, 0)
+                    shouldHighlight = true
+                elseif ((player.Name == Sheriff) and IsAlive(player) and ESPConfig.HighlightSheriff) then
+                    color = Color3.fromRGB(0, 0, 255)
+                    shouldHighlight = true
+                elseif
+                    (ESPConfig.HighlightInnocent and IsAlive(player) and (player.Name ~= Murder) and
+                        (player.Name ~= Sheriff) and
+                        (player.Name ~= Hero))
+                 then
+                    color = Color3.fromRGB(0, 255, 0)
+                    shouldHighlight = true
+                elseif
+                    ((player.Name == Hero) and IsAlive(player) and not IsAlive(game.Players[Sheriff]) and
+                        ESPConfig.HighlightSheriff)
+                 then
+                    color = Color3.fromRGB(255, 250, 0)
+                    shouldHighlight = true
+                end
+                if shouldHighlight then
+                    highlight = CreateHighlight(player)
+                    if highlight then
+                        highlight.FillColor = color
+                        highlight.OutlineColor = color
+                        highlight.Enabled = true
+                    end
+                elseif highlight then
+                    highlight.Enabled = false
+                end
+            end
+        end
+    end
+    function IsAlive(player)
+        for name, data in pairs(roles) do
+            if (player.Name == name) then
+                return not data.Killed and not data.Dead
+            end
+        end
+        return false
+    end
+    local function UpdateRoles()
+        roles = ReplicatedStorage:FindFirstChild("GetPlayerData", true):InvokeServer()
+        for name, data in pairs(roles) do
+            if (data.Role == "Murderer") then
+                Murder = name
+            elseif (data.Role == "Sheriff") then
+                Sheriff = name
+            elseif (data.Role == "Hero") then
+                Hero = name
+            end
+        end
+    end
+    Tabs.EspTab:Section({Title = gradient("Special ESP", Color3.fromHex("#b914fa"), Color3.fromHex("#7023c2"))})
+    Tabs.EspTab:Toggle(
+        {
+            Title = gradient("Higlight Murder", Color3.fromHex("#e80909"), Color3.fromHex("#630404")),
+            Default = false,
+            Callback = function(state)
+                ESPConfig.HighlightMurderer = state
+                if not state then
+                    UpdateHighlights()
+                end
+            end
+        }
+    )
+    Tabs.EspTab:Toggle(
+        {
+            Title = gradient("Highlight Innocent", Color3.fromHex("#0ff707"), Color3.fromHex("#1e690c")),
+            Default = false,
+            Callback = function(state)
+                ESPConfig.HighlightInnocent = state
+                if not state then
+                    UpdateHighlights()
+                end
+            end
+        }
+    )
+    Tabs.EspTab:Toggle(
+        {
+            Title = gradient("Highlight Sheriff", Color3.fromHex("#001e80"), Color3.fromHex("#16f2d9")),
+            Default = false,
+            Callback = function(state)
+                ESPConfig.HighlightSheriff = state
+                if not state then
+                    UpdateHighlights()
+                end
+            end
+        }
+    )
+    local gunDropESPEnabled = false
+    local gunDropHighlight = nil
+    local mapPaths = {
+        "ResearchFacility",
+        "Hospital3",
+        "MilBase",
+        "House2",
+        "Workplace",
+        "Mansion2",
+        "BioLab",
+        "Hotel",
+        "Factory",
+        "Bank2",
+        "PoliceStation"
+    }
+    local function createGunDropHighlight(gunDrop)
+        if (gunDropESPEnabled and gunDrop and not gunDrop:FindFirstChild("GunDropHighlight")) then
+            local highlight = Instance.new("Highlight")
+            highlight.Name = "GunDropHighlight"
+            highlight.FillColor = Color3.fromRGB(255, 215, 0)
+            highlight.OutlineColor = Color3.fromRGB(255, 165, 0)
+            highlight.Adornee = gunDrop
+            highlight.Parent = gunDrop
+        end
+    end
+    local function updateGunDropESP()
+        for _, mapName in pairs(mapPaths) do
+            local map = workspace:FindFirstChild(mapName)
+            if map then
+                local gunDrop = map:FindFirstChild("GunDrop")
+                if (gunDrop and gunDrop:FindFirstChild("GunDropHighlight")) then
+                    gunDrop.GunDropHighlight:Destroy()
+                end
+            end
+        end
+        if gunDropESPEnabled then
+            for _, mapName in pairs(mapPaths) do
+                local map = workspace:FindFirstChild(mapName)
+                if map then
+                    local gunDrop = map:FindFirstChild("GunDrop")
+                    if gunDrop then
+                        createGunDropHighlight(gunDrop)
+                    end
+                end
+            end
+        end
+    end
+    local function monitorGunDrops()
+        for _, mapName in pairs(mapPaths) do
+            local map = workspace:FindFirstChild(mapName)
+            if map then
+                map.ChildAdded:Connect(
+                    function(child)
+                        if (child.Name == "GunDrop") then
+                            createGunDropHighlight(child)
+                        end
+                    end
+                )
+            end
+        end
+    end
+    monitorGunDrops()
+    Tabs.EspTab:Toggle(
+        {
+            Title = gradient("GunDrop Highlight", Color3.fromHex("#ffff00"), Color3.fromHex("#4f4f00")),
+            Default = false,
+            Callback = function(state)
+                gunDropESPEnabled = state
+                updateGunDropESP()
+            end
+        }
+    )
+    workspace.ChildAdded:Connect(
+        function(child)
+            if table.find(mapPaths, child.Name) then
+                task.wait(2)
+                updateGunDropESP()
+            end
+        end
+    )
+    RunService.RenderStepped:Connect(
+        function()
+            UpdateRoles()
+            if (ESPConfig.HighlightMurderer or ESPConfig.HighlightInnocent or ESPConfig.HighlightSheriff) then
+                UpdateHighlights()
+            end
+        end
+    )
+    Players.PlayerRemoving:Connect(
+        function(player)
+            if (player == LP) then
+                RemoveAllHighlights()
+            end
+        end
+    )
+    Tabs.TeleportTab:Section({Title = gradient("Default TP", Color3.fromHex("#00448c"), Color3.fromHex("#0affd6"))})
+    local teleportTarget = nil
+    local teleportDropdown = nil
+    local function updateTeleportPlayers()
+        local playersList = {"Select Player"}
+        for _, player in pairs(Players:GetPlayers()) do
+            if (player ~= LocalPlayer) then
+                table.insert(playersList, player.Name)
+            end
+        end
+        return playersList
+    end
+    local function initializeTeleportDropdown()
+        teleportDropdown =
+            Tabs.TeleportTab:Dropdown(
+            {Title = "Players", Values = updateTeleportPlayers(), Value = "Select Player", Callback = function(selected)
+                    if (selected ~= "Select Player") then
+                        teleportTarget = Players:FindFirstChild(selected)
+                    else
+                        teleportTarget = nil
+                    end
+                end}
+        )
+    end
+    initializeTeleportDropdown()
+    Players.PlayerAdded:Connect(
+        function(player)
+            task.wait(1)
+            if teleportDropdown then
+                teleportDropdown:Refresh(updateTeleportPlayers())
+            end
+        end
+    )
+    Players.PlayerRemoving:Connect(
+        function(player)
+            if teleportDropdown then
+                teleportDropdown:Refresh(updateTeleportPlayers())
+            end
+        end
+    )
+    local function teleportToPlayer()
+        if (teleportTarget and teleportTarget.Character) then
+            local targetRoot = teleportTarget.Character:FindFirstChild("HumanoidRootPart")
+            local localRoot = LocalPlayer.Character:FindFirstChild("HumanoidRootPart")
+            if (targetRoot and localRoot) then
+                localRoot.CFrame = targetRoot.CFrame
+                WindUI:Notify(
+                    {
+                        Title = "Телепортация",
+                        Content = "Успешно телепортирован к " .. teleportTarget.Name,
+                        Icon = "check-circle",
+                        Duration = 3
+                    }
+                )
+            end
+        else
+            WindUI:Notify(
+                {Title = "Ошибка", Content = "Цель не найдена или недоступна", Icon = "x-circle", Duration = 3}
+            )
+        end
+    end
+    Tabs.TeleportTab:Button({Title = "Teleport to player", Callback = teleportToPlayer})
+    Tabs.TeleportTab:Button(
+        {Title = "Update players list", Callback = function()
+                teleportDropdown:Refresh(updateTeleportPlayers())
+            end}
+    )
+    Tabs.TeleportTab:Section({Title = gradient("Special TP", Color3.fromHex("#b914fa"), Color3.fromHex("#7023c2"))})
+    local function teleportToLobby()
+        local lobby = workspace:FindFirstChild("Lobby")
+        if not lobby then
+            WindUI:Notify({Title = "Teleport", Content = "Lobby not found!", Icon = "x-circle", Duration = 2})
+            return
+        end
+        local spawnPoint = lobby:FindFirstChild("SpawnPoint") or lobby:FindFirstChildOfClass("SpawnLocation")
+        if not spawnPoint then
+            spawnPoint = lobby:FindFirstChildWhichIsA("BasePart") or lobby
+        end
+        if (LocalPlayer.Character and LocalPlayer.Character:FindFirstChild("HumanoidRootPart")) then
+            LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(spawnPoint.Position + Vector3.new(0, 3, 0))
+            WindUI:Notify({Title = "Teleport", Content = "Teleported to Lobby!", Icon = "check-circle", Duration = 2})
+        end
+    end
+    Tabs.TeleportTab:Button({Title = "Teleport to Lobby", Callback = teleportToLobby})
+    Tabs.TeleportTab:Button(
+        {
+            Title = "Teleport to Sheriff",
+            Callback = function()
+                UpdateRoles()
+                if Sheriff then
+                    local sheriffPlayer = Players:FindFirstChild(Sheriff)
+                    if (sheriffPlayer and sheriffPlayer.Character) then
+                        local targetRoot = sheriffPlayer.Character:FindFirstChild("HumanoidRootPart")
+                        local localRoot = LocalPlayer.Character:FindFirstChild("HumanoidRootPart")
+                        if (targetRoot and localRoot) then
+                            localRoot.CFrame = targetRoot.CFrame
+                            WindUI:Notify(
+                                {
+                                    Title = "Телепортация",
+                                    Content = "Успешно телепортирован к шерифу " .. Sheriff,
+                                    Icon = "check-circle",
+                                    Duration = 3
+                                }
+                            )
+                        end
+                    else
+                        WindUI:Notify(
+                            {
+                                Title = "Ошибка",
+                                Content = "Шериф не найден или недоступен",
+                                Icon = "x-circle",
+                                Duration = 3
+                            }
+                        )
+                    end
+                else
+                    WindUI:Notify(
+                        {
+                            Title = "Ошибка",
+                            Content = "Шериф не определен в текущем матче",
+                            Icon = "x-circle",
+                            Duration = 3
+                        }
+                    )
+                end
+            end
+        }
+    )
+    Tabs.TeleportTab:Button(
+        {
+            Title = "Teleport to Murderer",
+            Callback = function()
+                UpdateRoles()
+                if Murder then
+                    local murderPlayer = Players:FindFirstChild(Murder)
+                    if (murderPlayer and murderPlayer.Character) then
+                        local targetRoot = murderPlayer.Character:FindFirstChild("HumanoidRootPart")
+                        local localRoot = LocalPlayer.Character:FindFirstChild("HumanoidRootPart")
+                        if (targetRoot and localRoot) then
+                            localRoot.CFrame = targetRoot.CFrame
+                            WindUI:Notify(
+                                {
+                                    Title = "Телепортация",
+                                    Content = "Успешно телепортирован к убийце " .. Murder,
+                                    Icon = "check-circle",
+                                    Duration = 3
+                                }
+                            )
+                        end
+                    else
+                        WindUI:Notify(
+                            {
+                                Title = "Ошибка",
+                                Content = "Убийца не найден или недоступен",
+                                Icon = "x-circle",
+                                Duration = 3
+                            }
+                        )
+                    end
+                else
+                    WindUI:Notify(
+                        {
+                            Title = "Ошибка",
+                            Content = "Убийца не определен в текущем матче",
+                            Icon = "x-circle",
+                            Duration = 3
+                        }
+                    )
+                end
+            end
+        }
+    )
+    Players.PlayerAdded:Connect(
+        function()
+            teleportDropdown:Refresh({updateTeleportPlayers()})
+        end
+    )
+    Players.PlayerRemoving:Connect(
+        function()
+            teleportDropdown:Refresh({updateTeleportPlayers()})
+        end
+    )
+    local roles = {}
+    local Murder, Sheriff
+    local isCameraLocked = false
+    local isSpectating = false
+    local lockedRole = nil
+    local cameraConnection = nil
+    local originalCameraType = Enum.CameraType.Custom
+    local originalCameraSubject = nil
+    function IsAlive(player)
+        for name, data in pairs(roles) do
+            if (player.Name == name) then
+                return not data.Killed and not data.Dead
+            end
+        end
+        return false
+    end
+    local function UpdateRoles()
+        local success, result =
+            pcall(
+            function()
+                return ReplicatedStorage:FindFirstChild("GetPlayerData", true):InvokeServer()
+            end
+        )
+        if success then
+            roles = result or {}
+            Murder, Sheriff = nil, nil
+            for name, data in pairs(roles) do
+                if (data.Role == "Murderer") then
+                    Murder = name
+                elseif (data.Role == "Sheriff") then
+                    Sheriff = name
+                end
+            end
+        end
+    end
+    Tabs.AimbotTab:Section({Title = gradient("Default AimBot", Color3.fromHex("#00448c"), Color3.fromHex("#0affd6"))})
+    RoleDropdown =
+        Tabs.AimbotTab:Dropdown(
+        {Title = "Target Role", Values = {"None", "Sheriff", "Murderer"}, Value = "None", Callback = function(selected)
+                lockedRole = ((selected ~= "None") and selected) or nil
+            end}
+    )
+    Tabs.AimbotTab:Toggle(
+        {Title = "Spectate Mode", Default = false, Callback = function(state)
+                isSpectating = state
+                if state then
+                    originalCameraType = CurrentCamera.CameraType
+                    originalCameraSubject = CurrentCamera.CameraSubject
+                    CurrentCamera.CameraType = Enum.CameraType.Scriptable
+                else
+                    CurrentCamera.CameraType = originalCameraType
+                    CurrentCamera.CameraSubject = originalCameraSubject
+                end
+            end}
+    )
+    Tabs.AimbotTab:Toggle(
+        {Title = "Lock Camera", Default = false, Callback = function(state)
+                isCameraLocked = state
+                if (not state and not isSpectating) then
+                    CurrentCamera.CameraType = originalCameraType
+                    CurrentCamera.CameraSubject = originalCameraSubject
+                end
+            end}
+    )
+    local function GetTargetPosition()
+        if not lockedRole then
+            return nil
+        end
+        local targetName = ((lockedRole == "Sheriff") and Sheriff) or Murder
+        if not targetName then
+            return nil
+        end
+        local player = Players:FindFirstChild(targetName)
+        if (not player or not IsAlive(player)) then
+            return nil
+        end
+        local character = player.Character
+        if not character then
+            return nil
+        end
+        local head = character:FindFirstChild("Head")
+        return (head and head.Position) or nil
+    end
+    local function UpdateSpectate()
+        if (not isSpectating or not lockedRole) then
+            return
+        end
+        local targetPos = GetTargetPosition()
+        if not targetPos then
+            return
+        end
+        local offset = CFrame.new(0, 2, 8)
+        local targetChar = Players:FindFirstChild(((lockedRole == "Sheriff") and Sheriff) or Murder).Character
+        if targetChar then
+            local root = targetChar:FindFirstChild("HumanoidRootPart")
+            if root then
+                CurrentCamera.CFrame = root.CFrame * offset
+            end
+        end
+    end
+    local function UpdateLockCamera()
+        if (not isCameraLocked or not lockedRole) then
+            return
+        end
+        local targetPos = GetTargetPosition()
+        if not targetPos then
+            return
+        end
+        local currentPos = CurrentCamera.CFrame.Position
+        CurrentCamera.CFrame = CFrame.new(currentPos, targetPos)
+    end
+    local function Update()
+        if isSpectating then
+            UpdateSpectate()
+        elseif isCameraLocked then
+            UpdateLockCamera()
+        end
+    end
+    local function AutoUpdate()
+        while true do
+            UpdateRoles()
+            task.wait(3)
+        end
+    end
+    coroutine.wrap(AutoUpdate)()
+    cameraConnection = RunService.RenderStepped:Connect(Update)
+    LocalPlayer.AncestryChanged:Connect(
+        function()
+            if (not LocalPlayer.Parent and cameraConnection) then
+                cameraConnection:Disconnect()
+                CurrentCamera.CameraType = originalCameraType
+                CurrentCamera.CameraSubject = originalCameraSubject
+            end
+        end
+    )
+    UpdateRoles()
+    Tabs.AimbotTab:Section(
+        {Title = gradient("Silent Aimbot (On rework)", Color3.fromHex("#00448c"), Color3.fromHex("#0affd6"))}
+    )
+    local AutoFarm = {
+        Enabled = false,
+        Mode = "Teleport",
+        TeleportDelay = 0,
+        MoveSpeed = 50,
+        WalkSpeed = 32,
+        Connection = nil,
+        CoinCheckInterval = 0.5,
+        CoinContainers = {
+            "Factory",
+            "Hospital3",
+            "MilBase",
+            "House2",
+            "Workplace",
+            "Mansion2",
+            "BioLab",
+            "Hotel",
+            "Bank2",
+            "PoliceStation",
+            "ResearchFacility",
+            "Lobby"
+        }
+    }
+    local function findNearestCoin()
+        local closestCoin = nil
+        local shortestDistance = math.huge
+        local character = LocalPlayer.Character
+        local humanoidRootPart = character and character:FindFirstChild("HumanoidRootPart")
+        if not humanoidRootPart then
+            return nil
+        end
+        for _, containerName in ipairs(AutoFarm.CoinContainers) do
+            local container = workspace:FindFirstChild(containerName)
+            if container then
+                local coinContainer =
+                    ((containerName == "Lobby") and container) or container:FindFirstChild("CoinContainer")
+                if coinContainer then
+                    for _, coin in ipairs(coinContainer:GetChildren()) do
+                        if coin:IsA("BasePart") then
+                            local distance = (humanoidRootPart.Position - coin.Position).Magnitude
+                            if (distance < shortestDistance) then
+                                shortestDistance = distance
+                                closestCoin = coin
+                            end
+                        end
+                    end
+                end
+            end
+        end
+        return closestCoin
+    end
+    local function teleportToCoin(coin)
+        if (not coin or not LocalPlayer.Character) then
+            return
+        end
+        local humanoidRootPart = LocalPlayer.Character:FindFirstChild("HumanoidRootPart")
+        if not humanoidRootPart then
+            return
+        end
+        humanoidRootPart.CFrame = CFrame.new(coin.Position + Vector3.new(0, 3, 0))
+        task.wait(AutoFarm.TeleportDelay)
+    end
+    local function smoothMoveToCoin(coin)
+        if (not coin or not LocalPlayer.Character) then
+            return
+        end
+        local humanoidRootPart = LocalPlayer.Character:FindFirstChild("HumanoidRootPart")
+        if not humanoidRootPart then
+            return
+        end
+        local startTime = tick()
+        local startPos = humanoidRootPart.Position
+        local endPos = coin.Position + Vector3.new(0, 3, 0)
+        local distance = (startPos - endPos).Magnitude
+        local duration = distance / AutoFarm.MoveSpeed
+        while ((tick() - startTime) < duration) and AutoFarm.Enabled do
+            if (not coin or not coin.Parent) then
+                break
+            end
+            local progress = math.min((tick() - startTime) / duration, 1)
+            humanoidRootPart.CFrame = CFrame.new(startPos:Lerp(endPos, progress))
+            task.wait()
+        end
+    end
+    local function walkToCoin(coin)
+        if (not coin or not LocalPlayer.Character) then
+            return
+        end
+        local humanoid = LocalPlayer.Character:FindFirstChildOfClass("Humanoid")
+        if not humanoid then
+            return
+        end
+        humanoid.WalkSpeed = AutoFarm.WalkSpeed
+        humanoid:MoveTo(coin.Position + Vector3.new(0, 0, 3))
+        local startTime = tick()
+        while AutoFarm.Enabled and (humanoid.MoveDirection.Magnitude > 0) and ((tick() - startTime) < 10) do
+            task.wait(0.5)
+        end
+    end
+    local function collectCoin(coin)
+        if (not coin or not LocalPlayer.Character) then
+            return
+        end
+        local humanoidRootPart = LocalPlayer.Character:FindFirstChild("HumanoidRootPart")
+        if not humanoidRootPart then
+            return
+        end
+        firetouchinterest(humanoidRootPart, coin, 0)
+        firetouchinterest(humanoidRootPart, coin, 1)
+    end
+    local function farmLoop()
+        while AutoFarm.Enabled do
+            local coin = findNearestCoin()
+            if coin then
+                if (AutoFarm.Mode == "Teleport") then
+                    teleportToCoin(coin)
+                elseif (AutoFarm.Mode == "Smooth") then
+                    smoothMoveToCoin(coin)
+                else
+                    walkToCoin(coin)
+                end
+                collectCoin(coin)
+            else
+                WindUI:Notify(
+                    {Title = "AutoFarm", Content = "No coins found nearby!", Icon = "alert-circle", Duration = 2}
+                )
+                task.wait(2)
+            end
+            task.wait(AutoFarm.CoinCheckInterval)
+        end
+    end
+    Tabs.AutoFarm:Section({Title = gradient("Coin Farming", Color3.fromHex("#FFD700"), Color3.fromHex("#FFA500"))})
+    Tabs.AutoFarm:Dropdown(
+        {Title = "Movement Mode", Values = {"Teleport", "Smooth", "Walk"}, Value = "Teleport", Callback = function(mode)
+                AutoFarm.Mode = mode
+                WindUI:Notify(
+                    {Title = "AutoFarm", Content = "Mode set to: " .. mode, Icon = "check-circle", Duration = 2}
+                )
+            end}
+    )
+    Tabs.AutoFarm:Slider(
+        {Title = "Teleport Delay (sec)", Value = {Min = 0, Max = 1, Default = 0, Step = 0.1}, Callback = function(value)
+                AutoFarm.TeleportDelay = value
+            end}
+    )
+    Tabs.AutoFarm:Slider(
+        {Title = "Smooth Move Speed", Value = {Min = 20, Max = 200, Default = 50}, Callback = function(value)
+                AutoFarm.MoveSpeed = value
+            end}
+    )
+    Tabs.AutoFarm:Slider(
+        {Title = "Walk Speed", Value = {Min = 16, Max = 100, Default = 32}, Callback = function(value)
+                AutoFarm.WalkSpeed = value
+            end}
+    )
+    Tabs.AutoFarm:Slider(
+        {
+            Title = "Check Interval (sec)",
+            Step = 0.1,
+            Value = {Min = 0.1, Max = 2, Default = 0.5},
+            Callback = function(value)
+                AutoFarm.CoinCheckInterval = value
+            end
+        }
+    )
+    Tabs.AutoFarm:Toggle(
+        {
+            Title = "Enable AutoFarm",
+            Default = false,
+            Callback = function(state)
+                AutoFarm.Enabled = state
+                if state then
+                    AutoFarm.Connection = task.spawn(farmLoop)
+                    WindUI:Notify(
+                        {
+                            Title = "AutoFarm",
+                            Content = "Started farming nearest coins!",
+                            Icon = "check-circle",
+                            Duration = 2
+                        }
+                    )
+                else
+                    if AutoFarm.Connection then
+                        task.cancel(AutoFarm.Connection)
+                    end
+                    WindUI:Notify(
+                        {Title = "AutoFarm", Content = "Stopped farming coins", Icon = "x-circle", Duration = 2}
+                    )
+                end
+            end
+        }
+    )
+    local GunSystem = {
+        AutoGrabEnabled = false,
+        NotifyGunDrop = true,
+        GunDropCheckInterval = 1,
+        ActiveGunDrops = {},
+        GunDropHighlights = {}
+    }
+    local mapPaths = {
+        "ResearchFacility",
+        "Hospital3",
+        "MilBase",
+        "House2",
+        "Workplace",
+        "Mansion2",
+        "BioLab",
+        "Hotel",
+        "Factory",
+        "Bank2",
+        "PoliceStation"
+    }
+    local function TeleportToMurderer(murderer)
+        local targetRoot = murderer.Character:FindFirstChild("HumanoidRootPart")
+        local localRoot = LocalPlayer.Character:FindFirstChild("HumanoidRootPart")
+        if (targetRoot and localRoot) then
+            localRoot.CFrame = targetRoot.CFrame * CFrame.new(0, 0, -5)
+            task.wait(0.3)
+            return true
+        end
+        return false
+    end
+    local function ScanForGunDrops()
+        GunSystem.ActiveGunDrops = {}
+        for _, mapName in ipairs(mapPaths) do
+            local map = workspace:FindFirstChild(mapName)
+            if map then
+                local gunDrop = map:FindFirstChild("GunDrop")
+                if gunDrop then
+                    table.insert(GunSystem.ActiveGunDrops, gunDrop)
+                end
+            end
+        end
+        local rootGunDrop = workspace:FindFirstChild("GunDrop")
+        if rootGunDrop then
+            table.insert(GunSystem.ActiveGunDrops, rootGunDrop)
+        end
+    end
+    local function EquipGun()
+        if (LocalPlayer.Character and LocalPlayer.Character:FindFirstChild("Gun")) then
+            return true
+        end
+        local gun = LocalPlayer.Backpack:FindFirstChild("Gun")
+        if gun then
+            gun.Parent = LocalPlayer.Character
+            task.wait(0.1)
+            return LocalPlayer.Character:FindFirstChild("Gun") ~= nil
+        end
+        return false
+    end
+    local function GrabGun(gunDrop)
+        if not gunDrop then
+            ScanForGunDrops()
+            if (#GunSystem.ActiveGunDrops == 0) then
+                WindUI:Notify(
+                    {Title = "Gun System", Content = "No guns available on the map", Icon = "x-circle", Duration = 3}
+                )
+                return false
+            end
+            local nearestGun = nil
+            local minDistance = math.huge
+            local character = LocalPlayer.Character
+            local humanoidRootPart = character and character:FindFirstChild("HumanoidRootPart")
+            if humanoidRootPart then
+                for _, drop in ipairs(GunSystem.ActiveGunDrops) do
+                    local distance = (humanoidRootPart.Position - drop.Position).Magnitude
+                    if (distance < minDistance) then
+                        nearestGun = drop
+                        minDistance = distance
+                    end
+                end
+            end
+            gunDrop = nearestGun
+        end
+        if (gunDrop and LocalPlayer.Character) then
+            local humanoidRootPart = LocalPlayer.Character:FindFirstChild("HumanoidRootPart")
+            if humanoidRootPart then
+                humanoidRootPart.CFrame = gunDrop.CFrame
+                task.wait(0.3)
+                local prompt = gunDrop:FindFirstChildOfClass("ProximityPrompt")
+                if prompt then
+                    fireproximityprompt(prompt)
+                    WindUI:Notify(
+                        {
+                            Title = "Gun System",
+                            Content = "Successfully grabbed the gun!",
+                            Icon = "check-circle",
+                            Duration = 3
+                        }
+                    )
+                    return true
+                end
+            end
+        end
+        return false
+    end
+    local function AutoGrabGun()
+        while GunSystem.AutoGrabEnabled do
+            ScanForGunDrops()
+            if ((#GunSystem.ActiveGunDrops > 0) and LocalPlayer.Character) then
+                local humanoidRootPart = LocalPlayer.Character:FindFirstChild("HumanoidRootPart")
+                if humanoidRootPart then
+                    local nearestGun = nil
+                    local minDistance = math.huge
+                    for _, gunDrop in ipairs(GunSystem.ActiveGunDrops) do
+                        local distance = (humanoidRootPart.Position - gunDrop.Position).Magnitude
+                        if (distance < minDistance) then
+                            nearestGun = gunDrop
+                            minDistance = distance
+                        end
+                    end
+                    if nearestGun then
+                        humanoidRootPart.CFrame = nearestGun.CFrame
+                        task.wait(0.3)
+                        local prompt = nearestGun:FindFirstChildOfClass("ProximityPrompt")
+                        if prompt then
+                            fireproximityprompt(prompt)
+                            task.wait(1)
+                        end
+                    end
+                end
+            end
+            task.wait(GunSystem.GunDropCheckInterval)
+        end
+    end
+    local function GetMurderer()
+        local roles = ReplicatedStorage:FindFirstChild("GetPlayerData"):InvokeServer()
+        for playerName, data in pairs(roles) do
+            if (data.Role == "Murderer") then
+                return Players:FindFirstChild(playerName)
+            end
+        end
+    end
+    local Players = game:GetService("Players")
+    local LocalPlayer = Players.LocalPlayer
+    local ReplicatedStorage = game:GetService("ReplicatedStorage")
+    local function GrabAndShootMurderer()
+        if not (LocalPlayer.Character and LocalPlayer.Character:FindFirstChild("Gun")) then
+            if not GrabGun() then
+                WindUI:Notify({Title = "Gun System", Content = "Failed to get gun!", Icon = "x-circle", Duration = 3})
+                return
+            end
+            task.wait(0.1)
+        end
+        if not EquipGun() then
+            WindUI:Notify({Title = "Gun System", Content = "Failed to equip gun!", Icon = "x-circle", Duration = 3})
+            return
+        end
+        local roles = ReplicatedStorage:FindFirstChild("GetPlayerData", true):InvokeServer()
+        local murderer = nil
+        for name, data in pairs(roles) do
+            if (data.Role == "Murderer") then
+                murderer = Players:FindFirstChild(name)
+                break
+            end
+        end
+        if (not murderer or not murderer.Character) then
+            WindUI:Notify({Title = "Gun System", Content = "Murderer not found!", Icon = "x-circle", Duration = 3})
+            return
+        end
+        local targetRoot = murderer.Character:FindFirstChild("HumanoidRootPart")
+        local localRoot = LocalPlayer.Character:FindFirstChild("HumanoidRootPart")
+        if (targetRoot and localRoot) then
+            localRoot.CFrame = targetRoot.CFrame * CFrame.new(0, 0, -4)
+            task.wait(0.1)
+        end
+        local gun = LocalPlayer.Character:FindFirstChild("Gun")
+        if not gun then
+            WindUI:Notify({Title = "Gun System", Content = "Gun not equipped!", Icon = "x-circle", Duration = 3})
+            return
+        end
+        local targetPart = murderer.Character:FindFirstChild("HumanoidRootPart")
+        if not targetPart then
+            return
+        end
+        local args = {[1] = 1, [2] = targetPart.Position, [3] = "AH2"}
+        if (gun:FindFirstChild("KnifeLocal") and gun.KnifeLocal:FindFirstChild("CreateBeam")) then
+            gun.KnifeLocal.CreateBeam.RemoteFunction:InvokeServer(unpack(args))
+            WindUI:Notify(
+                {Title = "Gun System", Content = "Successfully shot the murderer!", Icon = "check-circle", Duration = 3}
+            )
+        end
+    end
+    local Players = game:GetService("Players")
+    local LocalPlayer = Players.LocalPlayer
+    local ReplicatedStorage = game:GetService("ReplicatedStorage")
+    local gunDropESPEnabled = true
+    local notifiedGunDrops = {}
+    local mapGunDrops = {
+        "ResearchFacility",
+        "Hospital3",
+        "MilBase",
+        "House2",
+        "Workplace",
+        "Mansion2",
+        "BioLab",
+        "Hotel",
+        "Factory",
+        "Bank2",
+        "PoliceStation"
+    }
+    local function checkForGunDrops()
+        for _, mapName in ipairs(mapGunDrops) do
+            local map = workspace:FindFirstChild(mapName)
+            if map then
+                local gunDrop = map:FindFirstChild("GunDrop")
+                if (gunDrop and not notifiedGunDrops[gunDrop]) then
+                    if gunDropESPEnabled then
+                        WindUI:Notify(
+                            {
+                                Title = "Gun Drop Spawned",
+                                Content = "A gun has appeared on the map: " .. mapName,
+                                Icon = "alert-circle",
+                                Duration = 5
+                            }
+                        )
+                    end
+                    notifiedGunDrops[gunDrop] = true
+                end
+            end
+        end
+    end
+    local function setupGunDropMonitoring()
+        for _, mapName in ipairs(mapGunDrops) do
+            local map = workspace:FindFirstChild(mapName)
+            if map then
+                if map:FindFirstChild("GunDrop") then
+                    checkForGunDrops()
+                end
+                map.ChildAdded:Connect(
+                    function(child)
+                        if (child.Name == "GunDrop") then
+                            task.wait(0.5)
+                            checkForGunDrops()
+                        end
+                    end
+                )
+            end
+        end
+    end
+    local function setupGunDropRemovalTracking()
+        for _, mapName in ipairs(mapGunDrops) do
+            local map = workspace:FindFirstChild(mapName)
+            if map then
+                map.ChildRemoved:Connect(
+                    function(child)
+                        if ((child.Name == "GunDrop") and notifiedGunDrops[child]) then
+                            notifiedGunDrops[child] = nil
+                        end
+                    end
+                )
+            end
+        end
+    end
+    setupGunDropMonitoring()
+    setupGunDropRemovalTracking()
+    workspace.ChildAdded:Connect(
+        function(child)
+            if table.find(mapGunDrops, child.Name) then
+                task.wait(2)
+                checkForGunDrops()
+            end
+        end
+    )
+    Tabs.InnocentTab:Toggle(
+        {
+            Title = "Notify GunDrop",
+            Default = true,
+            Callback = function(state)
+                gunDropESPEnabled = state
+                if state then
+                    task.spawn(
+                        function()
+                            task.wait(1)
+                            checkForGunDrops()
+                        end
+                    )
+                end
+            end
+        }
+    )
+    Tabs.InnocentTab:Button(
+        {Title = "Grab Gun", Callback = function()
+                GrabGun()
+            end}
+    )
+    Tabs.InnocentTab:Toggle(
+        {Title = "Auto Grab Gun", Default = false, Callback = function(state)
+                GunSystem.AutoGrabEnabled = state
+                if state then
+                    coroutine.wrap(AutoGrabGun)()
+                    WindUI:Notify(
+                        {Title = "Gun System", Content = "Auto Grab Gun enabled!", Icon = "check-circle", Duration = 3}
+                    )
+                else
+                    WindUI:Notify(
+                        {Title = "Gun System", Content = "Auto Grab Gun disabled", Icon = "check-circle", Duration = 3}
+                    )
+                end
+            end}
+    )
+    Tabs.InnocentTab:Button(
+        {Title = "Grab Gun & Shoot Murderer", Callback = function()
+                GrabAndShootMurderer()
+            end}
+    )
+    task.spawn(
+        function()
+            if not LocalPlayer.Character then
+                LocalPlayer.CharacterAdded:Wait()
+            end
+            ScanForGunDrops()
+            if GunSystem.AutoGrabEnabled then
+                coroutine.wrap(AutoGrabGun)()
+            end
+        end
+    )
+    local killActive = false
+    local attackDelay = 0.5
+    local targetRoles = {"Sheriff", "Hero", "Innocent"}
+    local function getPlayerRole(player)
+        local roles = ReplicatedStorage:FindFirstChild("GetPlayerData", true):InvokeServer()
+        if (roles and roles[player.Name]) then
+            return roles[player.Name].Role
+        end
+        return nil
+    end
+    local function equipKnife()
+        local character = LocalPlayer.Character
+        if not character then
+            return false
+        end
+        if character:FindFirstChild("Knife") then
+            return true
+        end
+        local knife = LocalPlayer.Backpack:FindFirstChild("Knife")
+        if knife then
+            knife.Parent = character
+            return true
+        end
+        return false
+    end
+    local function getNearestTarget()
+        local targets = {}
+        local roles = ReplicatedStorage:FindFirstChild("GetPlayerData", true):InvokeServer()
+        local localRoot = LocalPlayer.Character and LocalPlayer.Character:FindFirstChild("HumanoidRootPart")
+        if not localRoot then
+            return nil
+        end
+        for _, player in ipairs(Players:GetPlayers()) do
+            if ((player ~= LocalPlayer) and player.Character) then
+                local role = getPlayerRole(player)
+                local humanoid = player.Character:FindFirstChild("Humanoid")
+                local targetRoot = player.Character:FindFirstChild("HumanoidRootPart")
+                if (role and humanoid and (humanoid.Health > 0) and targetRoot and table.find(targetRoles, role)) then
+                    table.insert(
+                        targets,
+                        {Player = player, Distance = (localRoot.Position - targetRoot.Position).Magnitude}
+                    )
+                end
+            end
+        end
+        table.sort(
+            targets,
+            function(a, b)
+                return a.Distance < b.Distance
+            end
+        )
+        return (targets[1] and targets[1].Player) or nil
+    end
+    local function attackTarget(target)
+        if (not target or not target.Character) then
+            return false
+        end
+        local humanoid = target.Character:FindFirstChild("Humanoid")
+        if (not humanoid or (humanoid.Health <= 0)) then
+            return false
+        end
+        if not equipKnife() then
+            WindUI:Notify({Title = "Kill Targets", Content = "No knife found!", Icon = "x-circle", Duration = 2})
+            return false
+        end
+        local targetRoot = target.Character:FindFirstChild("HumanoidRootPart")
+        local localRoot = LocalPlayer.Character:FindFirstChild("HumanoidRootPart")
+        if (targetRoot and localRoot) then
+            localRoot.CFrame =
+                CFrame.new(
+                targetRoot.Position + ((localRoot.Position - targetRoot.Position).Unit * 2),
+                targetRoot.Position
+            )
+        end
+        local knife = LocalPlayer.Character:FindFirstChild("Knife")
+        if (knife and knife:FindFirstChild("Stab")) then
+            for i = 1, 3 do
+                knife.Stab:FireServer("Down")
+            end
+            return true
+        end
+        return false
+    end
+    local function killTargets()
+        if killActive then
+            return
+        end
+        killActive = true
+        WindUI:Notify(
+            {
+                Title = "Kill Targets",
+                Content = "Starting attack on nearest targets...",
+                Icon = "alert-circle",
+                Duration = 2
+            }
+        )
+        local function attackSequence()
+            while killActive do
+                local target = getNearestTarget()
+                if not target then
+                    WindUI:Notify(
+                        {
+                            Title = "Kill Targets",
+                            Content = "No valid targets found!",
+                            Icon = "check-circle",
+                            Duration = 3
+                        }
+                    )
+                    killActive = false
+                    break
+                end
+                if attackTarget(target) then
+                    WindUI:Notify(
+                        {
+                            Title = "Kill Targets",
+                            Content = "Attacked " .. target.Name,
+                            Icon = "check-circle",
+                            Duration = 1
+                        }
+                    )
+                end
+                task.wait(attackDelay)
+            end
+        end
+        task.spawn(attackSequence)
+    end
+    local function stopKilling()
+        killActive = false
+        WindUI:Notify({Title = "Kill Targets", Content = "Attack sequence stopped", Icon = "x-circle", Duration = 2})
+    end
+    Tabs.MurderTab:Section({Title = gradient("Kill Functions", Color3.fromHex("#e80909"), Color3.fromHex("#630404"))})
+    Tabs.MurderTab:Toggle(
+        {Title = "Kill All", Default = false, Callback = function(state)
+                if state then
+                    killTargets()
+                else
+                    stopKilling()
+                end
+            end}
+    )
+    Tabs.MurderTab:Slider(
+        {
+            Title = "Attack Delay",
+            Step = 0.1,
+            Value = {Min = 0.1, Max = 2, Default = 0.5},
+            Callback = function(value)
+                attackDelay = value
+                WindUI:Notify(
+                    {
+                        Title = "Kill Targets",
+                        Content = "Delay set to " .. value .. "s",
+                        Icon = "check-circle",
+                        Duration = 2
+                    }
+                )
+            end
+        }
+    )
+    Tabs.MurderTab:Button(
+        {Title = "Equip Knife", Callback = function()
+                if equipKnife() then
+                    WindUI:Notify({Title = "Knife", Content = "Knife equipped!", Icon = "check-circle", Duration = 2})
+                else
+                    WindUI:Notify({Title = "Knife", Content = "No knife found!", Icon = "x-circle", Duration = 2})
+                end
+            end}
+    )
+    local shotButton = nil
+    local shotButtonFrame = nil
+    local shotButtonActive = false
+    local shotType = "Default"
+    local buttonSize = 50
+    local isDragging = false
+    local function CreateShotButton()
+        if shotButton then
+            return
+        end
+        local screenGui = game:GetService("CoreGui"):FindFirstChild("WindUI_SheriffGui") or Instance.new("ScreenGui")
+        screenGui.Name = "WindUI_SheriffGui"
+        screenGui.Parent = game:GetService("CoreGui")
+        screenGui.ResetOnSpawn = false
+        screenGui.DisplayOrder = 999
+        screenGui.IgnoreGuiInset = true
+        shotButtonFrame = Instance.new("Frame")
+        shotButtonFrame.Name = "ShotButtonFrame"
+        shotButtonFrame.Size = UDim2.new(0, buttonSize, 0, buttonSize)
+        shotButtonFrame.Position = UDim2.new(1, -buttonSize - 20, 0.5, -buttonSize / 2)
+        shotButtonFrame.AnchorPoint = Vector2.new(1, 0.5)
+        shotButtonFrame.BackgroundTransparency = 1
+        shotButtonFrame.ZIndex = 100
+        shotButton = Instance.new("TextButton")
+        shotButton.Name = "SheriffShotButton"
+        shotButton.Size = UDim2.new(1, 0, 1, 0)
+        shotButton.BackgroundColor3 = Color3.fromRGB(120, 120, 120)
+        shotButton.BackgroundTransparency = 0.5
+        shotButton.TextColor3 = Color3.fromRGB(255, 255, 255)
+        shotButton.Text = "SHOT"
+        shotButton.TextSize = 14
+        shotButton.Font = Enum.Font.GothamBold
+        shotButton.BorderSizePixel = 0
+        shotButton.ZIndex = 101
+        shotButton.AutoButtonColor = false
+        shotButton.TextScaled = true
+        local stroke = Instance.new("UIStroke")
+        stroke.Color = Color3.fromRGB(0, 40, 150)
+        stroke.Thickness = 2
+        stroke.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+        stroke.Transparency = 0.3
+        stroke.Parent = shotButton
+        local corner = Instance.new("UICorner")
+        corner.CornerRadius = UDim.new(0.3, 0)
+        corner.Parent = shotButton
+        local shadow = Instance.new("ImageLabel")
+        shadow.Name = "Shadow"
+        shadow.Size = UDim2.new(1, 10, 1, 10)
+        shadow.Position = UDim2.new(0.5, 0, 0.5, 0)
+        shadow.AnchorPoint = Vector2.new(0.5, 0.5)
+        shadow.BackgroundTransparency = 1
+        shadow.Image = "rbxassetid://1316045217"
+        shadow.ImageColor3 = Color3.new(0, 0, 0)
+        shadow.ImageTransparency = 0.85
+        shadow.ScaleType = Enum.ScaleType.Slice
+        shadow.SliceCenter = Rect.new(10, 10, 118, 118)
+        shadow.ZIndex = 100
+        shadow.Parent = shotButton
+        local function animatePress()
+            local tweenService = game:GetService("TweenService")
+            local pressDown =
+                tweenService:Create(
+                shotButton,
+                TweenInfo.new(0.1, Enum.EasingStyle.Quad, Enum.EasingDirection.Out),
+                {
+                    Size = UDim2.new(0.9, 0, 0.9, 0),
+                    BackgroundColor3 = Color3.fromRGB(70, 70, 70),
+                    TextColor3 = Color3.fromRGB(200, 200, 255)
+                }
+            )
+            local pressUp =
+                tweenService:Create(
+                shotButton,
+                TweenInfo.new(0.2, Enum.EasingStyle.Elastic, Enum.EasingDirection.Out),
+                {
+                    Size = UDim2.new(1, 0, 1, 0),
+                    BackgroundColor3 = Color3.fromRGB(100, 100, 100),
+                    TextColor3 = Color3.fromRGB(255, 255, 255)
+                }
+            )
+            pressDown:Play()
+            pressDown.Completed:Wait()
+            pressUp:Play()
+        end
+        shotButton.MouseButton1Click:Connect(
+            function()
+                animatePress()
+                if
+                    (not LocalPlayer.Character or not LocalPlayer.Character:FindFirstChild("Humanoid") or
+                        (LocalPlayer.Character.Humanoid.Health <= 0))
+                 then
+                    return
+                end
+                local success, roles =
+                    pcall(
+                    function()
+                        return ReplicatedStorage:FindFirstChild("GetPlayerData", true):InvokeServer()
+                    end
+                )
+                if (not success or not roles) then
+                    return
+                end
+                local murderer = nil
+                for name, data in pairs(roles) do
+                    if (data.Role == "Murderer") then
+                        murderer = Players:FindFirstChild(name)
+                        break
+                    end
+                end
+                if
+                    (not murderer or not murderer.Character or not murderer.Character:FindFirstChild("Humanoid") or
+                        (murderer.Character.Humanoid.Health <= 0))
+                 then
+                    return
+                end
+                local gun = LocalPlayer.Character:FindFirstChild("Gun") or LocalPlayer.Backpack:FindFirstChild("Gun")
+                if ((shotType == "Default") and not gun) then
+                    return
+                end
+                if (gun and not LocalPlayer.Character:FindFirstChild("Gun")) then
+                    gun.Parent = LocalPlayer.Character
+                end
+                if (shotType == "Teleport") then
+                    local targetRoot = murderer.Character:FindFirstChild("HumanoidRootPart")
+                    local localRoot = LocalPlayer.Character:FindFirstChild("HumanoidRootPart")
+                    if (targetRoot and localRoot) then
+                        localRoot.CFrame = targetRoot.CFrame * CFrame.new(0, 0, -4)
+                    end
+                end
+                if (gun and not LocalPlayer.Character:FindFirstChild("Gun")) then
+                    gun.Parent = LocalPlayer.Character
+                end
+                gun = LocalPlayer.Character:FindFirstChild("Gun")
+                if (gun and gun:FindFirstChild("KnifeLocal")) then
+                    local targetPart = murderer.Character:FindFirstChild("HumanoidRootPart")
+                    if targetPart then
+                        local args = {[1] = 10, [2] = targetPart.Position, [3] = "AH2"}
+                        gun.KnifeLocal.CreateBeam.RemoteFunction:InvokeServer(unpack(args))
+                    end
+                end
+            end
+        )
+        local dragInput
+        local dragStart
+        local startPos
+        local function updateInput(input)
+            local delta = input.Position - dragStart
+            local newPos =
+                UDim2.new(startPos.X.Scale, startPos.X.Offset + delta.X, startPos.Y.Scale, startPos.Y.Offset + delta.Y)
+            local guiSize = game:GetService("CoreGui").AbsoluteSize
+            newPos =
+                UDim2.new(
+                math.clamp(newPos.X.Scale, 0, 1),
+                math.clamp(newPos.X.Offset, 0, guiSize.X - buttonSize),
+                math.clamp(newPos.Y.Scale, 0, 1),
+                math.clamp(newPos.Y.Offset, 0, guiSize.Y - buttonSize)
+            )
+            shotButtonFrame.Position = newPos
+        end
+        shotButton.InputBegan:Connect(
+            function(input)
+                if (input.UserInputType == Enum.UserInputType.MouseButton1) then
+                    isDragging = true
+                    dragStart = input.Position
+                    startPos = shotButtonFrame.Position
+                    animatePress()
+                    input.Changed:Connect(
+                        function()
+                            if (input.UserInputState == Enum.UserInputState.End) then
+                                isDragging = false
+                            end
+                        end
+                    )
+                end
+            end
+        )
+        shotButton.InputChanged:Connect(
+            function(input)
+                if ((input.UserInputType == Enum.UserInputType.MouseMovement) and isDragging) then
+                    updateInput(input)
+                end
+            end
+        )
+        shotButton.Parent = shotButtonFrame
+        shotButtonFrame.Parent = screenGui
+        shotButtonActive = true
+        WindUI:Notify(
+            {Title = "Sheriff System", Content = "Shot button activated", Icon = "check-circle", Duration = 3}
+        )
+    end
+    local function RemoveShotButton()
+        if not shotButton then
+            return
+        end
+        if shotButton then
+            shotButton:Destroy()
+            shotButton = nil
+        end
+        if shotButtonFrame then
+            shotButtonFrame:Destroy()
+            shotButtonFrame = nil
+        end
+        local screenGui = game:GetService("CoreGui"):FindFirstChild("WindUI_SheriffGui")
+        if screenGui then
+            screenGui:Destroy()
+        end
+        shotButtonActive = false
+        WindUI:Notify({Title = "Shot Button", Content = "Deactivated", Icon = "check-circle", Duration = 3})
+    end
+    Tabs.SheriffTab:Section({Title = gradient("Shot functions", Color3.fromHex("#001e80"), Color3.fromHex("#16f2d9"))})
+    Tabs.SheriffTab:Dropdown(
+        {
+            Title = "Shot Type",
+            Values = {"Default", "Teleport"},
+            Value = "Default",
+            Callback = function(selectedType)
+                shotType = selectedType
+                WindUI:Notify(
+                    {
+                        Title = "Sheriff System",
+                        Content = "Shot Type: " .. selectedType,
+                        Icon = "check-circle",
+                        Duration = 3
+                    }
+                )
+            end
+        }
+    )
+    Tabs.SheriffTab:Button(
+        {Title = "Shoot murderer", Callback = function()
+                ShootMurderer()
+            end}
+    )
+    Tabs.SheriffTab:Section({Title = gradient("Shot Button", Color3.fromHex("#001e80"), Color3.fromHex("#16f2d9"))})
+    Tabs.SheriffTab:Button(
+        {Title = "Toggle Shot Button", Callback = function()
+                if shotButtonActive then
+                    RemoveShotButton()
+                else
+                    CreateShotButton()
+                end
+            end}
+    )
+    Tabs.SheriffTab:Slider(
+        {
+            Title = "Button Size",
+            Step = 1,
+            Value = {Min = 10, Max = 100, Default = 50},
+            Callback = function(size)
+                buttonSize = size
+                if shotButtonActive then
+                    local currentPos =
+                        (shotButtonFrame and shotButtonFrame.Position) or
+                        UDim2.new(1, -buttonSize - 20, 0.5, -buttonSize / 2)
+                    RemoveShotButton()
+                    CreateShotButton()
+                    if shotButtonFrame then
+                        shotButtonFrame.Position = currentPos
+                    end
+                end
+                WindUI:Notify(
+                    {Title = "Sheriff System", Content = "Size: " .. size, Icon = "check-circle", Duration = 3}
+                )
+            end
+        }
+    )
+    local function ShootMurderer()
+        if
+            (not LocalPlayer.Character or not LocalPlayer.Character:FindFirstChild("Humanoid") or
+                (LocalPlayer.Character.Humanoid.Health <= 0))
+         then
+            return
+        end
+        local success, roles =
+            pcall(
+            function()
+                return ReplicatedStorage:FindFirstChild("GetPlayerData", true):InvokeServer()
+            end
+        )
+        if (not success or not roles) then
+            return
+        end
+        local murderer = nil
+        for name, data in pairs(roles) do
+            if (data.Role == "Murderer") then
+                murderer = Players:FindFirstChild(name)
+                break
+            end
+        end
+        if
+            (not murderer or not murderer.Character or not murderer.Character:FindFirstChild("Humanoid") or
+                (murderer.Character.Humanoid.Health <= 0))
+         then
+            return
+        end
+        local gun = LocalPlayer.Character:FindFirstChild("Gun") or LocalPlayer.Backpack:FindFirstChild("Gun")
+        if ((shotType == "Default") and not gun) then
+            return
+        end
+        if (gun and not LocalPlayer.Character:FindFirstChild("Gun")) then
+            gun.Parent = LocalPlayer.Character
+        end
+        if (shotType == "Teleport") then
+            local targetRoot = murderer.Character:FindFirstChild("HumanoidRootPart")
+            local localRoot = LocalPlayer.Character:FindFirstChild("HumanoidRootPart")
+            if (targetRoot and localRoot) then
+                localRoot.CFrame = targetRoot.CFrame * CFrame.new(0, 0, -4)
+            end
+        end
+        if (gun and not LocalPlayer.Character:FindFirstChild("Gun")) then
+            gun.Parent = LocalPlayer.Character
+        end
+        gun = LocalPlayer.Character:FindFirstChild("Gun")
+        if (gun and gun:FindFirstChild("KnifeLocal")) then
+            local targetPart = murderer.Character:FindFirstChild("HumanoidRootPart")
+            if targetPart then
+                local args = {[1] = 1, [2] = targetPart.Position, [3] = "AH2"}
+                gun.KnifeLocal.CreateBeam.RemoteFunction:InvokeServer(unpack(args))
+            end
+        end
+    end
+    local Settings = {
+        Hitbox = {Enabled = false, Size = 5, Color = Color3.new(1, 0, 0), Adornments = {}, Connections = {}},
+        Noclip = {Enabled = false, Connection = nil},
+        AntiAFK = {Enabled = false, Connection = nil}
+    }
+    local function ToggleNoclip(state)
+        if state then
+            Settings.Noclip.Connection =
+                RunService.Stepped:Connect(
+                function()
+                    local chr = LocalPlayer.Character
+                    if chr then
+                        for _, part in pairs(chr:GetDescendants()) do
+                            if part:IsA("BasePart") then
+                                part.CanCollide = false
+                            end
+                        end
+                    end
+                end
+            )
+        elseif Settings.Noclip.Connection then
+            Settings.Noclip.Connection:Disconnect()
+        end
+    end
+    local function UpdateHitboxes()
+        for _, plr in pairs(Players:GetPlayers()) do
+            if (plr ~= LocalPlayer) then
+                local chr = plr.Character
+                local box = Settings.Hitbox.Adornments[plr]
+                if (chr and Settings.Hitbox.Enabled) then
+                    local root = chr:FindFirstChild("HumanoidRootPart")
+                    if root then
+                        if not box then
+                            box = Instance.new("BoxHandleAdornment")
+                            box.Adornee = root
+                            box.Size = Vector3.new(Settings.Hitbox.Size, Settings.Hitbox.Size, Settings.Hitbox.Size)
+                            box.Color3 = Settings.Hitbox.Color
+                            box.Transparency = 0.4
+                            box.ZIndex = 10
+                            box.Parent = root
+                            Settings.Hitbox.Adornments[plr] = box
+                        else
+                            box.Size = Vector3.new(Settings.Hitbox.Size, Settings.Hitbox.Size, Settings.Hitbox.Size)
+                            box.Color3 = Settings.Hitbox.Color
+                        end
+                    end
+                elseif box then
+                    box:Destroy()
+                    Settings.Hitbox.Adornments[plr] = nil
+                end
+            end
+        end
+    end
+    local function ToggleAntiAFK(state)
+        if state then
+            Settings.AntiAFK.Connection =
+                RunService.Heartbeat:Connect(
+                function()
+                    pcall(
+                        function()
+                            local vu = game:GetService("VirtualUser")
+                            vu:CaptureController()
+                            vu:ClickButton2(Vector2.new())
+                        end
+                    )
+                end
+            )
+        elseif Settings.AntiAFK.Connection then
+            Settings.AntiAFK.Connection:Disconnect()
+        end
+    end
+    Tabs.SettingsTab:Section({Title = gradient("Hitboxes", Color3.fromHex("#ff0000"), Color3.fromHex("#ff8800"))})
+    Tabs.SettingsTab:Toggle(
+        {Title = "Hitboxes", Callback = function(state)
+                Settings.Hitbox.Enabled = state
+                if state then
+                    RunService.Heartbeat:Connect(UpdateHitboxes)
+                else
+                    for _, box in pairs(Settings.Hitbox.Adornments) do
+                        if box then
+                            box:Destroy()
+                        end
+                    end
+                    Settings.Hitbox.Adornments = {}
+                end
+            end}
+    )
+    Tabs.SettingsTab:Slider(
+        {Title = "Hitbox size", Value = {Min = 1, Max = 10, Default = 5}, Callback = function(val)
+                Settings.Hitbox.Size = val
+                UpdateHitboxes()
+            end}
+    )
+    Tabs.SettingsTab:Colorpicker(
+        {Title = "Hitbox color", Default = Color3.new(1, 0, 0), Callback = function(col)
+                Settings.Hitbox.Color = col
+                UpdateHitboxes()
+            end}
+    )
+    Tabs.SettingsTab:Section(
+        {Title = gradient("Character Functions", Color3.fromHex("#00eaff"), Color3.fromHex("#002a2e"))}
+    )
+    Tabs.SettingsTab:Toggle(
+        {Title = "Anti-AFK", Callback = function(state)
+                Settings.AntiAFK.Enabled = state
+                ToggleAntiAFK(state)
+            end}
+    )
+    Tabs.SettingsTab:Toggle(
+        {Title = "NoClip", Callback = function(state)
+                Settings.Noclip.Enabled = state
+                ToggleNoclip(state)
+            end}
+    )
+    Tabs.SettingsTab:Section({Title = gradient("Auto Execute", Color3.fromHex("#00ff40"), Color3.fromHex("#88f2a2"))})
+    local AutoInject = {
+        Enabled = false,
+        ScriptURL  = ""
+    }
+    Tabs.SettingsTab:Toggle(
+        {
+            Title = "Auto Inject on Rejoin/Hop",
+            Default = false,
+            Callback = function(state)
+                AutoInject.Enabled = state
+                if state then
+                    SetupAutoInject()
+                    WindUI:Notify(
+                        {
+                            Title = "Auto Inject",
+                            Content = "Автоинжект включен! Скрипт перезапустится автоматически.",
+                            Duration = 3
+                        }
+                    )
+                else
+                    WindUI:Notify({Title = "Auto Inject", Content = "Автоинжект отключен", Duration = 3})
+                end
+            end
+        }
+    )
+    local function SetupAutoInject()
+        if not AutoInject.Enabled then
+            return
+        end
+        local TeleportService = game:GetService("TeleportService")
+        local Players = game:GetService("Players")
+        local LocalPlayer = Players.LocalPlayer
+        spawn(
+            function()
+                wait(2)
+                if AutoInject.Enabled then
+                    pcall(
+                        function()
+                            loadstring(game:HttpGet(AutoInject.ScriptURL))()
+                        end
+                    )
+                end
+            end
+        )
+        LocalPlayer.OnTeleport:Connect(
+            function(state)
+                if ((state == Enum.TeleportState.Started) and AutoInject.Enabled) then
+                    queue_on_teleport(
+                        [[
+
+                wait(2)
+
+                loadstring(game:HttpGet("]] ..
+                            AutoInject.ScriptURL .. [["))()
+
+            ]]
+                    )
+                end
+            end
+        )
+        game:GetService("Players").PlayerRemoving:Connect(
+            function(player)
+                if ((player == LocalPlayer) and AutoInject.Enabled) then
+                    queue_on_teleport(
+                        [[
+
+                wait(2)
+
+                loadstring(game:HttpGet("]] ..
+                            AutoInject.ScriptURL .. [["))()
+
+            ]]
+                    )
+                end
+            end
+        )
+    end
+    Tabs.SettingsTab:Button(
+        {
+            Title = "Manual Re-Inject",
+            Callback = function()
+                pcall(
+                    function()
+                        loadstring(game:HttpGet(AutoInject.ScriptURL))()
+                        WindUI:Notify({Title = "Manual Inject", Content = "Скрипт успешно перезагружен!", Duration = 3})
+                    end
+                )
+            end
+        }
+    )
+    Tabs.SocialsTab:Paragraph(
+        {
+            Title = gradient("", Color3.fromHex("#001e80"), Color3.fromHex("#16f2d9")),
+            Desc = "KryX MM2",
+            Image = "🔪",
+            Color = "Blue",
+            Buttons = {
+                {
+                    Icon = "circle",
+                    Title = "KryX Hub",
+                    Callback = function()
+                        if pcall(setclipboard, "Thankyou for using") then
+                            WindUI:Notify(
+                                {
+                                    Title = "Copied!",
+                                    Content = "Soon!.",
+                                    Duration = 3,
+                                    Icon = "check-fill"
+                                }
+                            )
+                        else
+                            WindUI:Notify(
+                                {
+                                    Title = "Copy error",
+                                    Content = "Failed to copy link. The setclipboard function may not be available.",
+                                    Duration = 5,
+                                    Icon = "x-fill"
+                                }
+                            )
+                        end
+                    end
+                }
+            }
+        }
+    )
+    Tabs.SocialsTab:Paragraph(
+        {
+            Title = gradient("", Color3.fromHex("#ffffff"), Color3.fromHex("#363636")),
+            Desc = "",
+            Image = "",
+            Color = "",
+            Buttons = {
+                {
+                    Title = "KryX hub",
+                    Icon = "circle",
+                    Callback = function()
+                        if pcall(setclipboard, "Thankyou for using") then
+                            WindUI:Notify(
+                                {
+                                    Title = "KryX!",
+                                    Content = ".",
+                                    Duration = 3,
+                                    Icon = "check-fill"
+                                }
+                            )
+                        else
+                            WindUI:Notify(
+                                {
+                                    Title = "soon",
+                                    Content = "soon.",
+                                    Duration = 5,
+                                    Icon = "x-fill"
+                                }
+                            )
+                        end
+                    end
+                }
+            }
+        }
+    )
+    Tabs.ChangelogsTab:Code(
+        {
+            Title = "Changelogs:",
+            Code = [[
+
+      ⚫KryX Hub MM2 commands:
+
+    |• Silent Aimbot
+
+    |• All Sheriff Functions
+
+    |• Better shot
+
+    |• Fixed errors
+
+    |• Shot variants [default; teleport]
+
+    |• Faster shots
+
+    |• New shot button
+
+    |• Shot button settings
+
+    |•All Murder Functions
+
+    |• Fixed kill player
+
+    |• Kill all function
+
+    |• All Innocent Functions
+
+    |• Grab GunDrop
+
+    |• Auto Grab Gun Drop
+
+    |• Grab gun and shoot murder function
+
+    |• Fixed Notifications
+
+    |• Fixed Check GunDrop Function
+
+    |• Autofarm Money
+
+    |• Autofarm variables [Tp; smooth; walk]
+
+    |• Coin checker function
+
+    |• Autofarm settings
+
+    |• Tp to lobby function
+
+]]
+        }
+    )
+    Tabs.ChangelogsTab:Code(
+        {
+            Title = "Next:",
+            Code = [[ The next update is [v1.1]
+
+    In future we will be add:
+
+    • Autofarm rare eggs
+
+    • Fix bugs
+
+    • New esp functions [tracers; names; highlights and more!]
+
+    • Grab Gun Variables [Tp to gun; Gun tp to you]
+
+]]
+        }
+    )
+    local TeleportService = game:GetService("TeleportService")
+    local HttpService = game:GetService("HttpService")
+    local Players = game:GetService("Players")
+    Tabs.ServerTab:Button(
+        {
+            Title = "Rejoin",
+            Callback = function()
+                local success, error =
+                    pcall(
+                    function()
+                        TeleportService:TeleportToPlaceInstance(game.PlaceId, game.JobId, Players.LocalPlayer)
+                    end
+                )
+                if not success then
+                    warn("Rejoin error:", error)
+                end
+            end
+        }
+    )
+    Tabs.ServerTab:Section({Title = ""})
+    Tabs.ServerTab:Button(
+        {
+            Title = "Server Hop",
+            Callback = function()
+                local placeId = game.PlaceId
+                local currentJobId = game.JobId
+                local function serverHop()
+                    local servers = {}
+                    local success, result =
+                        pcall(
+                        function()
+                            return HttpService:JSONDecode(
+                                HttpService:GetAsync(
+                                    "https://games.roblox.com/v1/games/" ..
+                                        placeId .. "/servers/Public?sortOrder=Asc&limit=100"
+                                )
+                            )
+                        end
+                    )
+                    if (success and result and result.data) then
+                        for _, server in ipairs(result.data) do
+                            if (server.id ~= currentJobId) then
+                                table.insert(servers, server)
+                            end
+                        end
+                        if (#servers > 0) then
+                            TeleportService:TeleportToPlaceInstance(placeId, servers[math.random(#servers)].id)
+                        else
+                            TeleportService:Teleport(placeId)
+                        end
+                    else
+                        TeleportService:Teleport(placeId)
+                    end
+                end
+                pcall(serverHop)
+            end
+        }
+    )
+    Tabs.ServerTab:Button(
+        {
+            Title = "Join to Lower Server",
+            Callback = function()
+                local placeId = game.PlaceId
+                local currentJobId = game.JobId
+                local function joinLowerServer()
+                    local servers = {}
+                    local success, result =
+                        pcall(
+                        function()
+                            return HttpService:JSONDecode(
+                                HttpService:GetAsync(
+                                    "https://games.roblox.com/v1/games/" ..
+                                        placeId .. "/servers/Public?sortOrder=Asc&limit=100"
+                                )
+                            )
+                        end
+                    )
+                    if (success and result and result.data) then
+                        for _, server in ipairs(result.data) do
+                            if ((server.id ~= currentJobId) and (server.playing < (server.maxPlayers or 30))) then
+                                table.insert(servers, server)
+                            end
+                        end
+                        table.sort(
+                            servers,
+                            function(a, b)
+                                return a.playing < b.playing
+                            end
+                        )
+                        if (#servers > 0) then
+                            TeleportService:TeleportToPlaceInstance(placeId, servers[1].id)
+                        else
+                            TeleportService:Teleport(placeId)
+                        end
+                    else
+                        TeleportService:Teleport(placeId)
+                    end
+                end
+                pcall(joinLowerServer)
+            end
+        }
+    )
+    local HttpService = game:GetService("HttpService")
+    local folderPath = "WindUI"
+    makefolder(folderPath)
+    local function SaveFile(fileName, data)
+        local filePath = folderPath .. "/" .. fileName .. ".json"
+        local jsonData = HttpService:JSONEncode(data)
+        writefile(filePath, jsonData)
+    end
+    local function LoadFile(fileName)
+        local filePath = folderPath .. "/" .. fileName .. ".json"
+        if isfile(filePath) then
+            local jsonData = readfile(filePath)
+            return HttpService:JSONDecode(jsonData)
+        end
+    end
+    local function ListFiles()
+        local files = {}
+        for _, file in ipairs(listfiles(folderPath)) do
+            local fileName = file:match("([^/]+)%.json$")
+            if fileName then
+                table.insert(files, fileName)
+            end
+        end
+        return files
+    end
+    Tabs.WindowTab:Section({Title = "Window"})
+    local themeValues = {}
+    for name, _ in pairs(WindUI:GetThemes()) do
+        table.insert(themeValues, name)
+    end
+    local themeDropdown =
+        Tabs.WindowTab:Dropdown(
+        {
+            Title = "Select Theme",
+            Multi = false,
+            AllowNone = false,
+            Value = nil,
+            Values = themeValues,
+            Callback = function(theme)
+                WindUI:SetTheme(theme)
+            end
+        }
+    )
+    themeDropdown:Select(WindUI:GetCurrentTheme())
+    local ToggleTransparency =
+        Tabs.WindowTab:Toggle(
+        {Title = "Toggle Window Transparency", Callback = function(e)
+                Window:ToggleTransparency(e)
+            end, Value = WindUI:GetTransparency()}
+    )
+    Tabs.WindowTab:Section({Title = "Save"})
+    local fileNameInput = ""
+    Tabs.WindowTab:Input(
+        {Title = "Write File Name", PlaceholderText = "Enter file name", Callback = function(text)
+                fileNameInput = text
+            end}
+    )
+    Tabs.WindowTab:Button(
+        {Title = "Save File", Callback = function()
+                if (fileNameInput ~= "") then
+                    SaveFile(fileNameInput, {Transparent = WindUI:GetTransparency(), Theme = WindUI:GetCurrentTheme()})
+                end
+            end}
+    )
+    Tabs.WindowTab:Section({Title = "Load"})
+    local filesDropdown
+    local files = ListFiles()
+    filesDropdown =
+        Tabs.WindowTab:Dropdown(
+        {Title = "Select File", Multi = false, AllowNone = true, Values = files, Callback = function(selectedFile)
+                fileNameInput = selectedFile
+            end}
+    )
+    Tabs.WindowTab:Button(
+        {Title = "Load File", Callback = function()
+                if (fileNameInput ~= "") then
+                    local data = LoadFile(fileNameInput)
+                    if data then
+                        WindUI:Notify(
+                            {
+                                Title = "File Loaded",
+                                Content = "Loaded data: " .. HttpService:JSONEncode(data),
+                                Duration = 5
+                            }
+                        )
+                        if data.Transparent then
+                            Window:ToggleTransparency(data.Transparent)
+                            ToggleTransparency:SetValue(data.Transparent)
+                        end
+                        if data.Theme then
+                            WindUI:SetTheme(data.Theme)
+                        end
+                    end
+                end
+            end}
+    )
+    Tabs.WindowTab:Button(
+        {Title = "Overwrite File", Callback = function()
+                if (fileNameInput ~= "") then
+                    SaveFile(fileNameInput, {Transparent = WindUI:GetTransparency(), Theme = WindUI:GetCurrentTheme()})
+                end
+            end}
+    )
+    Tabs.WindowTab:Button(
+        {Title = "Refresh List", Callback = function()
+                filesDropdown:Refresh(ListFiles())
+            end}
+    )
+    local currentThemeName = WindUI:GetCurrentTheme()
+    local themes = WindUI:GetThemes()
+    local ThemeAccent = themes[currentThemeName].Accent
+    local ThemeOutline = themes[currentThemeName].Outline
+    local ThemeText = themes[currentThemeName].Text
+    local ThemePlaceholderText = themes[currentThemeName].PlaceholderText
+    function updateTheme()
+        WindUI:AddTheme(
+            {
+                Name = currentThemeName,
+                Accent = ThemeAccent,
+                Outline = ThemeOutline,
+                Text = ThemeText,
+                PlaceholderText = ThemePlaceholderText
+            }
+        )
+        WindUI:SetTheme(currentThemeName)
+    end
+    Tabs.CreateThemeTab:Colorpicker(
+        {Title = "Background Color", Default = Color3.fromHex(ThemeAccent), Callback = function(color)
+                ThemeAccent = color
+            end}
+    )
+    Tabs.CreateThemeTab:Colorpicker(
+        {Title = "Outline Color", Default = Color3.fromHex(ThemeOutline), Callback = function(color)
+                ThemeOutline = color
+            end}
+    )
+    Tabs.CreateThemeTab:Colorpicker(
+        {Title = "Text Color", Default = Color3.fromHex(ThemeText), Callback = function(color)
+                ThemeText = color
+            end}
+    )
+    Tabs.CreateThemeTab:Button(
+        {
+            Title = "Update Theme",
+            Callback = function()
+                WindUI:AddTheme(
+                    {
+                        Name = currentThemeName,
+                        Accent = ThemeAccent,
+                        Outline = ThemeOutline,
+                        Text = ThemeText,
+                        PlaceholderText = ThemePlaceholderText
+                    }
+                )
+                WindUI:SetTheme(currentThemeName)
+                WindUI:Notify(
+                    {
+                        Title = "Theme updated",
+                        Content = "New script '" .. currentThemeName .. "' применена!",
+                        Duration = 3,
+                        Icon = "check-circle"
+                    }
+                )
+            end
+        }
+    )
+end
