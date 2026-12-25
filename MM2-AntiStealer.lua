@@ -666,7 +666,7 @@ do
     local fullyProtected = (isNamecallHooked or isFireServerHooked) and (isRequestHooked or rawReq ~= nil)
     if fullyProtected then
         showInGameAlert(
-            "Anti-Stealer by kryx",
+            "Anti-Stealer by kryX",
             "Inventory protection is active! Trades work stately.",
             false
         )
