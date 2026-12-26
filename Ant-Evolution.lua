@@ -1,5 +1,5 @@
 -- ValueHat Gui 5
-local UI = loadstring(game:HttpGet('https://raw.githubusercontent.com/ValueHat-Script/Valuehat-script/refs/heads/main/ValueHatGui5.lua'))().Init("kryX | Ant Evolution")
+local UI = loadstring(game:HttpGet('https://raw.githubusercontent.com/ValueHat-Script/Valuehat-script/refs/heads/main/ValueHatGui5.lua'))().Init("Ant Evolution by KryX")
 
 local Players = game:GetService("Players")
 local Workspace = game:GetService("Workspace")
